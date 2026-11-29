@@ -34,6 +34,68 @@ SCORE_VERSION = 4  # OHLCV tabanli hacim ivmesi
 SIGNAL_HISTORY_FILE = Path("bsc_signal_history.json")
 
 
+# GECKOTERMINAL ISTEK YONETIMI
+# Tum GeckoTerminal istekleri tek noktadan gecer:
+# - Iki istek arasinda en az GECKO_DELAY saniye
+# - HTTP 429 durumunda 5, 10 ve 20 saniye bekleyerek yeniden deneme
+# - Ayni URL/parametre istegi tarama boyunca tekrar edilmez
+GECKO_RETRY_DELAYS = (5, 10, 20)
+_GECKO_LAST_REQUEST_AT = None
+_GECKO_RESPONSE_CACHE = {}
+
+
+def gecko_get_json(url, headers=None, params=None):
+    global _GECKO_LAST_REQUEST_AT
+
+    normalized_params = tuple(sorted(
+        (str(key), str(value)) for key, value in (params or {}).items()
+    ))
+    normalized_headers = tuple(sorted(
+        (str(key), str(value)) for key, value in (headers or {}).items()
+    ))
+    cache_key = (url, normalized_params, normalized_headers)
+
+    if cache_key in _GECKO_RESPONSE_CACHE:
+        print("GeckoTerminal onbellek kullanildi:", url)
+        return _GECKO_RESPONSE_CACHE[cache_key]
+
+    for attempt in range(len(GECKO_RETRY_DELAYS) + 1):
+        if _GECKO_LAST_REQUEST_AT is not None:
+            elapsed = time.monotonic() - _GECKO_LAST_REQUEST_AT
+            remaining = GECKO_DELAY - elapsed
+            if remaining > 0:
+                time.sleep(remaining)
+
+        _GECKO_LAST_REQUEST_AT = time.monotonic()
+
+        response = requests.get(
+            url,
+            headers=headers,
+            params=params,
+            timeout=REQUEST_TIMEOUT,
+        )
+
+        if response.status_code == 429:
+            if attempt >= len(GECKO_RETRY_DELAYS):
+                print("GeckoTerminal 429: tum tekrar denemeler tukendi.")
+                response.raise_for_status()
+
+            wait_seconds = GECKO_RETRY_DELAYS[attempt]
+            print(
+                f"GeckoTerminal 429: {wait_seconds} saniye beklenip "
+                f"yeniden denenecek ({attempt + 1}/3)."
+            )
+            time.sleep(wait_seconds)
+            continue
+
+        response.raise_for_status()
+        payload = response.json()
+        _GECKO_RESPONSE_CACHE[cache_key] = payload
+        return payload
+
+    raise RuntimeError("GeckoTerminal istegi tamamlanamadi.")
+
+
 def number(value, default=0.0):
     try:
         if value is None or value == "":
@@ -148,17 +210,14 @@ def get_latest_tokens():
     for page in range(1, GECKO_NEW_POOL_PAGES + 1):
         print(f"\nGeckoTerminal sayfa {page} taraniyor...")
         try:
-            response = requests.get(
+            payload = gecko_get_json(
                 gecko_url,
                 headers=headers,
                 params={
                     "include": "base_token,quote_token",
                     "page": page,
                 },
-                timeout=REQUEST_TIMEOUT,
             )
-            response.raise_for_status()
-            payload = response.json()
             pools = payload.get("data", [])
 
             for item in payload.get("included", []):
@@ -189,9 +248,6 @@ def get_latest_tokens():
             )
         except Exception as exc:
             print(f"GeckoTerminal sayfa {page} hatasi:", str(exc))
-
-        # Kamu API limitine karsi temkinli istek araligi
-        time.sleep(GECKO_DELAY)
 
     print("\nToplam benzersiz BSC adresi:", len(tokens))
     return tokens
@@ -337,9 +393,8 @@ def get_pool_trade_metrics(pair, liquidity):
     headers = {"Accept": "application/json;version=20230203"}
 
     try:
-        response = requests.get(url, headers=headers, timeout=REQUEST_TIMEOUT)
-        response.raise_for_status()
-        trades = response.json().get("data", [])
+        payload = gecko_get_json(url, headers=headers)
+        trades = payload.get("data", [])
 
         now = datetime.now(timezone.utc)
         cutoff = now - timedelta(minutes=5)
@@ -435,15 +490,11 @@ def get_pool_ohlcv_metrics(pair):
     }
 
     try:
-        response = requests.get(
+        payload = gecko_get_json(
             url,
             headers=headers,
             params=params,
-            timeout=REQUEST_TIMEOUT,
         )
-        response.raise_for_status()
-
-        payload = response.json()
         rows = (
             payload.get("data", {})
             .get("attributes", {})
@@ -793,6 +844,7 @@ def analyze_pairs(pairs):
         "security_rejected": 0,
         "security_passed": 0,
         "score_rejected": 0,
+        "ohlcv_unavailable_rejected": 0,
     }
 
     print("\n========== ON FILTRE KONTROLU ==========")
@@ -923,11 +975,9 @@ def analyze_pairs(pairs):
 
         print("ISLEM DETAYI KONTROL EDILIYOR:", symbol)
         item["trade_metrics"] = get_pool_trade_metrics(pair, item["liquidity"])
-        time.sleep(GECKO_DELAY)
 
         print("5 DK MUM VERISI KONTROL EDILIYOR:", symbol)
         item["ohlcv_metrics"] = get_pool_ohlcv_metrics(pair)
-        time.sleep(GECKO_DELAY)
 
         trade = item["trade_metrics"]
         if trade.get("available"):
@@ -965,7 +1015,9 @@ def analyze_pairs(pairs):
 
         pair = item["pair"]
         base = pair.get("baseToken") or {}
-        passed = item["score"] >= MIN_SIGNAL_SCORE
+        score_passed = item["score"] >= MIN_SIGNAL_SCORE
+        ohlcv_available = bool(item["ohlcv_metrics"].get("available"))
+        passed = score_passed and ohlcv_available
 
         print("\n----------------------------------------")
         print("TOKEN:", base.get("name", "Unknown"))
@@ -976,11 +1028,17 @@ def analyze_pairs(pairs):
         print("ISLEM HACMINDE ALICI PAYI:", result["trade_buy_share"])
         print("HACIM IVMESI:", result["acceleration"])
         print("PUAN DAGILIMI:", result["parts"])
-        print("SONUC:", "ESIGI GECTI" if passed else "50 PUAN ALTINDA - ELENDI")
-
         if passed:
+            print("SONUC: ESIGI GECTI VE HACIM IVMESI VERISI MEVCUT")
             accepted.append(item)
+        elif not ohlcv_available:
+            print(
+                "SONUC: HACIM IVMESI VERISI YOK - SINYAL ICIN ELENDI |",
+                item["ohlcv_metrics"].get("reason", "Bilinmiyor"),
+            )
+            stats["ohlcv_unavailable_rejected"] += 1
         else:
+            print("SONUC: 50 PUAN ALTINDA - ELENDI")
             stats["score_rejected"] += 1
 
     accepted.sort(key=lambda item: item["score"], reverse=True)
@@ -1028,6 +1086,14 @@ def process_signals(candidates, history):
 
         score = item["score"]
         if score < MIN_SIGNAL_SCORE:
+            continue
+
+        ohlcv = item.get("ohlcv_metrics") or {}
+        if not ohlcv.get("available"):
+            print(
+                "SINYAL ENGELLENDI: Gecerli OHLCV hacim ivmesi verisi yok.",
+                ohlcv.get("reason", ""),
+            )
             continue
 
         key = address.lower()
