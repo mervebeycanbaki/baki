@@ -4,7 +4,7 @@ name: BSC Erken Coin Avcisi
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
