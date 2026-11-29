@@ -69,5 +69,12 @@
     "alert_at": "2026-11-29T20:25:05.164964+00:00",
     "name": "SamuraiSUPER",
     "symbol": "SAMU"
+  },
+  "0xc39ae40b7f668e9419c1412c1ec3c91f4a04d376": {
+    "alert_score": 52,
+    "score_version": 4,
+    "alert_at": "2026-11-29T23:23:57.096534+00:00",
+    "name": "Optimus (optimustracker.ai)",
+    "symbol": "OPTIMUS"
   }
 }
