@@ -48,5 +48,12 @@
     "alert_at": "2026-11-28T10:18:21.609619+00:00",
     "name": "🦆大佬链",
     "symbol": "🦆大佬链"
+  },
+  "0x8ed65965ea1993f543478abb0ccef4267c29d8cf": {
+    "alert_score": 51,
+    "score_version": 3,
+    "alert_at": "2026-11-29T01:00:19.312933+00:00",
+    "name": "Binance AI",
+    "symbol": "BIBI"
   }
 }
