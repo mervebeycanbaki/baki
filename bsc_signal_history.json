@@ -55,5 +55,19 @@
     "alert_at": "2026-11-29T01:00:19.312933+00:00",
     "name": "Binance AI",
     "symbol": "BIBI"
+  },
+  "0x98e54401f63b07e98eaedd22cd637ef83ff27777": {
+    "alert_score": 54,
+    "score_version": 4,
+    "alert_at": "2026-11-29T20:25:03.875395+00:00",
+    "name": "Ani",
+    "symbol": "Ani"
+  },
+  "0x57573640afa7c022918c3baf596f41d5404e14d9": {
+    "alert_score": 53,
+    "score_version": 4,
+    "alert_at": "2026-11-29T20:25:05.164964+00:00",
+    "name": "SamuraiSUPER",
+    "symbol": "SAMU"
   }
 }
