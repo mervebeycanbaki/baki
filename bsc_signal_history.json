@@ -76,5 +76,12 @@
     "alert_at": "2026-11-29T23:23:57.096534+00:00",
     "name": "Optimus (optimustracker.ai)",
     "symbol": "OPTIMUS"
+  },
+  "0x850c6188a1570c9da7af846d5ca82b6045d0af5d": {
+    "alert_score": 56,
+    "score_version": 4,
+    "alert_at": "2026-11-30T03:24:48.502955+00:00",
+    "name": "⭐属狗首富",
+    "symbol": "⭐属狗首富"
   }
 }
