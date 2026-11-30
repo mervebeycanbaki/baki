@@ -104,5 +104,12 @@
     "alert_at": "2026-11-30T19:24:17.405737+00:00",
     "name": "🏆VikingChain",
     "symbol": "🏆VIKI"
+  },
+  "0xe85ba1c3b328436fe465204e584aa09b4af67777": {
+    "alert_score": 51,
+    "score_version": 4,
+    "alert_at": "2026-11-30T20:24:39.109975+00:00",
+    "name": "MemeMode",
+    "symbol": "MEME"
   }
 }
