@@ -29,7 +29,7 @@ GOPLUS_DELAY = 2.1
 MIN_SIGNAL_SCORE = 50
 SCORE_ALERT_INCREASE = 10
 MAX_ALERTS_PER_SCAN = 20
-SCORE_VERSION = 4  # OHLCV tabanli hacim ivmesi
+SCORE_VERSION = 5  # 1 dk OHLCV tabanli hacim ivmesi
 
 SIGNAL_HISTORY_FILE = Path("bsc_signal_history.json")
 
@@ -467,7 +467,7 @@ def get_pool_trade_metrics(pair, liquidity):
 
 
 # ==================================================
-# GECKOTERMINAL 5 DAKIKALIK OHLCV / HACIM IVMESI
+# GECKOTERMINAL 1 DAKIKALIK OHLCV / HACIM IVMESI
 # ==================================================
 
 def get_pool_ohlcv_metrics(pair):
@@ -482,7 +482,7 @@ def get_pool_ohlcv_metrics(pair):
     )
     headers = {"Accept": "application/json;version=20230203"}
     params = {
-        "aggregate": 5,
+        "aggregate": 1,
         "limit": 10,
         "currency": "usd",
         "token": "base",
@@ -505,66 +505,58 @@ def get_pool_ohlcv_metrics(pair):
             return {"available": False, "reason": "OHLCV yaniti beklenen formatta degil"}
 
         bars = []
-
         for row in rows:
             if not isinstance(row, list) or len(row) < 6:
                 continue
-
             try:
                 timestamp = int(float(row[0]))
                 volume_usd = float(row[5])
             except (ValueError, TypeError):
                 continue
-
             if volume_usd < 0:
                 continue
-
             bars.append({"timestamp": timestamp, "volume": volume_usd})
 
-        # API siralamasi degisebilse de zamani artan siraya al
         bars.sort(key=lambda item: item["timestamp"])
 
-        # Mumun bitmis olmasina ek olarak 60 saniyelik API onbellegi payi birak
+        # Mum kapanisi ve API gecikmesi icin 60 saniyelik guvenlik payi
         safe_now = int(time.time()) - 60
         completed = [
             bar for bar in bars
-            if bar["timestamp"] + 300 <= safe_now
+            if bar["timestamp"] + 60 <= safe_now
         ]
 
         if len(completed) < 4:
             return {
                 "available": False,
                 "reason": (
-                    f"Yalnizca {len(completed)} tamamlanmis 5 dk mum var; "
-                    "ivme icin en az 4 mum gerekli"
+                    f"Yalnizca {len(completed)} tamamlanmis 1 dk mum var; "
+                    "ivme icin 3 referans + 1 tetikleyici mum gerekli"
                 ),
                 "completed_bars": len(completed),
             }
 
         last_four = completed[-4:]
 
-        # Bos araliklari dahil ederek ard arda dort 5 dk mum oldugunu dogrula
+        # Mumlar arasinda ard arda 60 saniyelik aralik bulunmali
         for index in range(1, len(last_four)):
-            gap = (
-                last_four[index]["timestamp"]
-                - last_four[index - 1]["timestamp"]
-            )
-            if gap != 300:
+            gap = last_four[index]["timestamp"] - last_four[index - 1]["timestamp"]
+            if gap != 60:
                 return {
                     "available": False,
-                    "reason": "OHLCV mumlari arasinda eksik 5 dk aralik var",
+                    "reason": "OHLCV mumlari arasinda eksik 1 dk aralik var",
                     "completed_bars": len(completed),
                 }
 
+        # Ilk 3 mum referans; son (4.) mum tetikleyici ve ortalamaya dahil degil
         previous_volumes = [bar["volume"] for bar in last_four[:3]]
         latest_volume = last_four[-1]["volume"]
         baseline_average = sum(previous_volumes) / 3.0
 
-        # Cok dusuk taban hacmi oranlari yapay sekilde buyutebilir
         if baseline_average < 100:
             return {
                 "available": False,
-                "reason": "Onceki uc mumun ortalama hacmi 100 USD altinda",
+                "reason": "Onceki 3 mumun ortalama hacmi 100 USD altinda",
                 "latest_volume": latest_volume,
                 "baseline_average": baseline_average,
                 "completed_bars": len(completed),
@@ -587,7 +579,7 @@ def get_pool_ohlcv_metrics(pair):
 
 
 # ==================================================
-# PUANLAMA V4 - GERCEK 5 DK MUM IVMESI
+# PUANLAMA V4 - GERCEK 1 DK MUM IVMESI
 # ==================================================
 
 def calculate_score(pair, age_hours, trade_metrics=None, ohlcv_metrics=None):
@@ -689,7 +681,7 @@ def calculate_score(pair, age_hours, trade_metrics=None, ohlcv_metrics=None):
     parts["turnover"] = points
     score += points
 
-    # 6. HACIM IVMESI - 10, TAMAMLANMIS 5 DK MUMLERINDEN
+    # 6. HACIM IVMESI - 10, TAMAMLANMIS 1 DK MUMLERINDEN
     ohlcv_metrics = ohlcv_metrics or {}
     acceleration = None
     acceleration_points = 0
@@ -976,7 +968,7 @@ def analyze_pairs(pairs):
         print("ISLEM DETAYI KONTROL EDILIYOR:", symbol)
         item["trade_metrics"] = get_pool_trade_metrics(pair, item["liquidity"])
 
-        print("5 DK MUM VERISI KONTROL EDILIYOR:", symbol)
+        print("1 DK MUM VERISI KONTROL EDILIYOR:", symbol)
         item["ohlcv_metrics"] = get_pool_ohlcv_metrics(pair)
 
         trade = item["trade_metrics"]
@@ -991,8 +983,8 @@ def analyze_pairs(pairs):
 
         ohlcv = item["ohlcv_metrics"]
         if ohlcv.get("available"):
-            print("SON TAMAMLANMIS 5 DK MUM HACMI:", round(ohlcv["latest_volume"], 2))
-            print("ONCEKI 3 MUM ORTALAMASI:", round(ohlcv["baseline_average"], 2))
+            print("SON TAMAMLANMIS 1 DK MUM HACMI:", round(ohlcv["latest_volume"], 2))
+            print("ONCEKI 3 TAMAMLANMIS 1 DK MUM ORTALAMASI:", round(ohlcv["baseline_average"], 2))
             print("HACIM IVMESI:", round(ohlcv["acceleration"], 2), "kat")
         else:
             print("HACIM IVMESI HESAPLANAMADI:", ohlcv.get("reason"))
@@ -1142,7 +1134,7 @@ def process_signals(candidates, history):
         if ohlcv.get("available"):
             acceleration_text = (
                 f"{ohlcv['acceleration']:.2f} kat "
-                "(son tamamlanmis 5 dk mum / onceki 3 mum ortalamasi)"
+                "(son tamamlanmis 1 dk mum / onceki 3 tamamlanmis 1 dk mum ortalamasi)"
             )
         else:
             acceleration_text = (
@@ -1201,7 +1193,7 @@ def process_signals(candidates, history):
             f"{warning_text}\n\n"
             f"📄 Token kontrati:\n{address}\n\n"
             f"🔗 DexScreener: {pair.get('url', '')}\n\n"
-            "⚠️ OHLCV ivmesi yalnizca tamamlanmis mumlarla hesaplanir.\n"
+            "⚠️ 1 dk OHLCV ivmesi yalnizca tamamlanmis mumlarla hesaplanir.\n"
             "⚠️ Guvenlik kontrolleri kesin garanti degildir.\n"
             "⚠️ Otomatik alim yapilmaz. Yatirim tavsiyesi degildir."
         )
@@ -1248,8 +1240,8 @@ def print_candidates(candidates):
         print("HACIM/LIKIDITE:", round(details["turnover"] * 100, 2), "%")
 
         if ohlcv.get("available"):
-            print("SON TAMAMLANMIS 5 DK MUM HACMI:", round(ohlcv["latest_volume"], 2))
-            print("ONCEKI 3 MUM ORTALAMASI:", round(ohlcv["baseline_average"], 2))
+            print("SON TAMAMLANMIS 1 DK MUM HACMI:", round(ohlcv["latest_volume"], 2))
+            print("ONCEKI 3 TAMAMLANMIS 1 DK MUM ORTALAMASI:", round(ohlcv["baseline_average"], 2))
             print("HACIM IVMESI:", round(ohlcv["acceleration"], 2), "kat")
         else:
             print("HACIM IVMESI HESAPLANAMADI:", ohlcv.get("reason"))
@@ -1267,7 +1259,7 @@ def print_candidates(candidates):
 
 def main():
     print("=" * 55)
-    print("BSC ERKEN COIN AVCISI - PUANLAMA V4 OHLCV")
+    print("BSC ERKEN COIN AVCISI - PUANLAMA V5 1 DK OHLCV")
     print(
         "Tarama:",
         datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
