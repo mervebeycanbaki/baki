@@ -125,5 +125,12 @@
     "alert_at": "2026-12-01T00:25:09.500649+00:00",
     "name": "Pikachu",
     "symbol": "Pikachu"
+  },
+  "0x15e5fde6214e3fb695b1e639ecf9ecd76654b930": {
+    "alert_score": 54,
+    "score_version": 4,
+    "alert_at": "2026-12-01T05:25:08.992314+00:00",
+    "name": "Mini",
+    "symbol": "MINI"
   }
 }
