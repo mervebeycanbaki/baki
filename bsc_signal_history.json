@@ -132,5 +132,12 @@
     "alert_at": "2026-12-01T05:25:08.992314+00:00",
     "name": "Mini",
     "symbol": "MINI"
+  },
+  "0x05296f8ede17a56ff900213b5a973f280f94a599": {
+    "alert_score": 50,
+    "score_version": 4,
+    "alert_at": "2026-12-01T07:00:38.853091+00:00",
+    "name": "Tencent",
+    "symbol": "TENCENTB"
   }
 }
