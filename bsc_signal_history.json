@@ -139,5 +139,12 @@
     "alert_at": "2026-12-01T07:00:38.853091+00:00",
     "name": "Tencent",
     "symbol": "TENCENTB"
+  },
+  "0x4787d8961665660afb429715e42c01c0bde87777": {
+    "alert_score": 62,
+    "score_version": 4,
+    "alert_at": "2026-12-01T07:25:07.841496+00:00",
+    "name": "Q币",
+    "symbol": "Q币"
   }
 }
