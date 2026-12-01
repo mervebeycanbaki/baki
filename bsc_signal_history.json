@@ -118,5 +118,12 @@
     "alert_at": "2026-11-30T23:24:55.380337+00:00",
     "name": "占卜",
     "symbol": "占卜"
+  },
+  "0xf1bf4391b6e9a7019c07a0d5b4f237528d34d3d4": {
+    "alert_score": 52,
+    "score_version": 4,
+    "alert_at": "2026-12-01T00:25:09.500649+00:00",
+    "name": "Pikachu",
+    "symbol": "Pikachu"
   }
 }
