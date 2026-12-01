@@ -146,5 +146,12 @@
     "alert_at": "2026-12-01T07:25:07.841496+00:00",
     "name": "Q币",
     "symbol": "Q币"
+  },
+  "0xf3f5abda5506f4d66bed86abdc2f90e6bf4e677c": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-01T16:15:05.484826+00:00",
+    "name": "Diamond",
+    "symbol": "DIAM"
   }
 }
