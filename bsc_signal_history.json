@@ -175,5 +175,12 @@
     "alert_at": "2026-12-02T05:24:48.329282+00:00",
     "name": "SatoshiWhale",
     "symbol": "SATO"
+  },
+  "0xc81893959a8d8e88fdea9b936f6fdeb95d4f9a63": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-02T10:25:09.010588+00:00",
+    "name": "Doge",
+    "symbol": "DOG"
   }
 }
