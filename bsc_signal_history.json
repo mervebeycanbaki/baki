@@ -168,5 +168,12 @@
     "alert_at": "2026-12-02T03:25:05.882891+00:00",
     "name": "TrumpDragon",
     "symbol": "TRUM"
+  },
+  "0x89dd5c18f2df0a9433289bb9af689c8fb0354a8f": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-02T05:24:48.329282+00:00",
+    "name": "SatoshiWhale",
+    "symbol": "SATO"
   }
 }
