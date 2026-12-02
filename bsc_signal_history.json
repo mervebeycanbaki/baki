@@ -182,5 +182,12 @@
     "alert_at": "2026-12-02T10:25:09.010588+00:00",
     "name": "Doge",
     "symbol": "DOG"
+  },
+  "0x5d5dcb2f5e71e4dd697b2a90d65276f0c156de1e": {
+    "alert_score": 65,
+    "score_version": 5,
+    "alert_at": "2026-12-02T18:24:56.231901+00:00",
+    "name": "Super Inu",
+    "symbol": "SI"
   }
 }
