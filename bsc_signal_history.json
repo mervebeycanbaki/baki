@@ -189,5 +189,12 @@
     "alert_at": "2026-12-02T18:24:56.231901+00:00",
     "name": "Super Inu",
     "symbol": "SI"
+  },
+  "0x93f68aba0e07020a6190c04763b22c2b2b597777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-02T20:24:57.344622+00:00",
+    "name": "Stock god",
+    "symbol": "Warren"
   }
 }
