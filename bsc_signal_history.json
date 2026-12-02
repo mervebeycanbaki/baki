@@ -161,5 +161,12 @@
     "alert_at": "2026-12-01T20:24:52.997311+00:00",
     "name": "Pikachu",
     "symbol": "Pikachu"
+  },
+  "0xf363ae56388b70530ecf437d7d69992a02c6da79": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-02T03:25:05.882891+00:00",
+    "name": "TrumpDragon",
+    "symbol": "TRUM"
   }
 }
