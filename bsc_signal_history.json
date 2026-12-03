@@ -203,5 +203,12 @@
     "alert_at": "2026-12-03T00:25:08.896091+00:00",
     "name": "Army Rocket",
     "symbol": "AR"
+  },
+  "0xc9e4ba6179a1e65b545cfdc35421e67ac812314a": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-03T04:24:47.555572+00:00",
+    "name": "Pump",
+    "symbol": "PUM"
   }
 }
