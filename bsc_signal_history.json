@@ -252,5 +252,19 @@
     "alert_at": "2026-12-03T21:25:08.602005+00:00",
     "name": "DogeQueen",
     "symbol": "DOG"
+  },
+  "0xb2a4c89bc4597d04728cb3e5ad8d3eaa7e9c7eed": {
+    "alert_score": 62,
+    "score_version": 5,
+    "alert_at": "2026-12-03T22:24:55.946595+00:00",
+    "name": "元宇宙",
+    "symbol": "元宇宙"
+  },
+  "0x22f17a6356fc348ce645587717e04e8283b8bf03": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-03T22:24:57.274342+00:00",
+    "name": "QCAT",
+    "symbol": "QCAT"
   }
 }
