@@ -238,5 +238,12 @@
     "alert_at": "2026-12-03T17:25:11.031443+00:00",
     "name": "MarsGold",
     "symbol": "MAR"
+  },
+  "0x066b8fa8ebcc56a4f35af4efe7e0c95c3e93f3b7": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-03T18:25:04.146694+00:00",
+    "name": "Galaxy Mini",
+    "symbol": "GALA"
   }
 }
