@@ -210,5 +210,12 @@
     "alert_at": "2026-12-03T04:24:47.555572+00:00",
     "name": "Pump",
     "symbol": "PUM"
+  },
+  "0x007c8a9ba2df11b5f3585f1aed254887b3e4327e": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-03T05:12:08.707365+00:00",
+    "name": "金球",
+    "symbol": "金球"
   }
 }
