@@ -231,5 +231,12 @@
     "alert_at": "2026-12-03T09:24:55.929721+00:00",
     "name": "Stock god",
     "symbol": "Warren"
+  },
+  "0x99d54d8c27dba45c5b86c85410e0b43e2f6052e4": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-03T17:25:11.031443+00:00",
+    "name": "MarsGold",
+    "symbol": "MAR"
   }
 }
