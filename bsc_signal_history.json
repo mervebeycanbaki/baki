@@ -217,5 +217,12 @@
     "alert_at": "2026-12-03T05:12:08.707365+00:00",
     "name": "金球",
     "symbol": "金球"
+  },
+  "0x0517ef69db9cf5631b40c58d1ffb91f98bc1c1b9": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-03T05:25:02.849893+00:00",
+    "name": "Santahat",
+    "symbol": "SAN"
   }
 }
