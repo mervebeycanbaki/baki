@@ -224,5 +224,12 @@
     "alert_at": "2026-12-03T05:25:02.849893+00:00",
     "name": "Santahat",
     "symbol": "SAN"
+  },
+  "0x2ae657fcfbd2b2f8e1e79910a0527a22bc36f4b2": {
+    "alert_score": 65,
+    "score_version": 5,
+    "alert_at": "2026-12-03T09:24:55.929721+00:00",
+    "name": "Stock god",
+    "symbol": "Warren"
   }
 }
