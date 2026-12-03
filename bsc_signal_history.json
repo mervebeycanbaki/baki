@@ -245,5 +245,12 @@
     "alert_at": "2026-12-03T18:25:04.146694+00:00",
     "name": "Galaxy Mini",
     "symbol": "GALA"
+  },
+  "0x8bf5bbf8b61239dd98c84f37a16d6d3947ff7796": {
+    "alert_score": 56,
+    "score_version": 5,
+    "alert_at": "2026-12-03T21:25:08.602005+00:00",
+    "name": "DogeQueen",
+    "symbol": "DOG"
   }
 }
