@@ -343,5 +343,12 @@
     "alert_at": "2026-12-04T16:25:05.708294+00:00",
     "name": "FedRate",
     "symbol": "FEDR"
+  },
+  "0x25a9aacecf7e2a2bb642ab24ff6b4cbd79f73d24": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-04T22:25:03.459315+00:00",
+    "name": "GangDAO",
+    "symbol": "GANG"
   }
 }
