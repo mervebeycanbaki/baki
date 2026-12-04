@@ -350,5 +350,12 @@
     "alert_at": "2026-12-04T22:25:03.459315+00:00",
     "name": "GangDAO",
     "symbol": "GANG"
+  },
+  "0x026573b0c45a66a710c295def95f68404e4b7e55": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-04T23:24:55.796960+00:00",
+    "name": "GangCash",
+    "symbol": "GANG"
   }
 }
