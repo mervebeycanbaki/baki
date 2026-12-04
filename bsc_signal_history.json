@@ -294,5 +294,12 @@
     "alert_at": "2026-12-04T06:25:05.316410+00:00",
     "name": "safe Binance",
     "symbol": "SAFE"
+  },
+  "0xac4c2b0903d5cfc90112b15e0e6416ee2e4c479e": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-04T10:25:03.936424+00:00",
+    "name": "首富首富",
+    "symbol": "首富首富"
   }
 }
