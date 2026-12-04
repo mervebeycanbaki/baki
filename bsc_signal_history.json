@@ -329,5 +329,12 @@
     "alert_at": "2026-12-04T15:00:40.116022+00:00",
     "name": "Quantum Inu",
     "symbol": "QI"
+  },
+  "0xcce191f7566f6d23e79ddc16878ee22a5090fe88": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-04T15:25:04.890164+00:00",
+    "name": "BearClub🪙",
+    "symbol": "BEAR🪙"
   }
 }
