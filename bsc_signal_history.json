@@ -280,5 +280,12 @@
     "alert_at": "2026-12-04T02:24:46.827834+00:00",
     "name": "Standard😎",
     "symbol": "STA😎"
+  },
+  "0x0a96842a7e2d0d2513c74033f6e1562027b4b06c": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-04T06:03:17.766841+00:00",
+    "name": "属马旺财",
+    "symbol": "属马旺财"
   }
 }
