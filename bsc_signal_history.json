@@ -322,5 +322,12 @@
     "alert_at": "2026-12-04T13:25:11.914894+00:00",
     "name": "BOND AGENT",
     "symbol": "BAGENT"
+  },
+  "0xd2ae21368e081c9ad33a6d3290aed5887378f3ca": {
+    "alert_score": 63,
+    "score_version": 5,
+    "alert_at": "2026-12-04T15:00:40.116022+00:00",
+    "name": "Quantum Inu",
+    "symbol": "QI"
   }
 }
