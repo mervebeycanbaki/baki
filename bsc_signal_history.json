@@ -336,5 +336,12 @@
     "alert_at": "2026-12-04T15:25:04.890164+00:00",
     "name": "BearClub🪙",
     "symbol": "BEAR🪙"
+  },
+  "0x0057ebb17b51efb9fcf17cbfe301ba8854997c9f": {
+    "alert_score": 61,
+    "score_version": 5,
+    "alert_at": "2026-12-04T16:25:05.708294+00:00",
+    "name": "FedRate",
+    "symbol": "FEDR"
   }
 }
