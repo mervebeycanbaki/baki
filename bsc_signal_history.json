@@ -287,5 +287,12 @@
     "alert_at": "2026-12-04T06:03:17.766841+00:00",
     "name": "属马旺财",
     "symbol": "属马旺财"
+  },
+  "0xfd60d579da015a5e94e164bbe0d73c36fc51969b": {
+    "alert_score": 58,
+    "score_version": 5,
+    "alert_at": "2026-12-04T06:25:05.316410+00:00",
+    "name": "safe Binance",
+    "symbol": "SAFE"
   }
 }
