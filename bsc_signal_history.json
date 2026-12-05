@@ -476,5 +476,12 @@
     "alert_at": "2026-12-05T20:25:06.039121+00:00",
     "name": "PandaViking V3",
     "symbol": "PV"
+  },
+  "0xd4d8f9d6b80ef94e1b1075612a76526b0dbf9282": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-05T23:25:10.267521+00:00",
+    "name": "Mini SMART",
+    "symbol": "MS"
   }
 }
