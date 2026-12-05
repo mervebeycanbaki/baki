@@ -455,5 +455,12 @@
     "alert_at": "2026-12-05T18:25:10.140407+00:00",
     "name": "p=nis",
     "symbol": "P=NIS"
+  },
+  "0x2bc5c1f3ba10a6f68250ea4b51f4122669464989": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-05T19:24:53.143755+00:00",
+    "name": "SafeDoge",
+    "symbol": "SAFE"
   }
 }
