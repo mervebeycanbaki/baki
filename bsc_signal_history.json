@@ -427,5 +427,12 @@
     "alert_at": "2026-12-05T13:25:11.792955+00:00",
     "name": "Quantum Inu",
     "symbol": "QI"
+  },
+  "0x05eb499dbe2be26687bd74bb5b6372ae44e57777": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-05T14:29:07.649777+00:00",
+    "name": "miao biao",
+    "symbol": "miao"
   }
 }
