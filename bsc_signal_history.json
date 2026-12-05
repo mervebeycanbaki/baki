@@ -441,5 +441,19 @@
     "alert_at": "2026-12-05T17:25:09.950686+00:00",
     "name": "Claudia",
     "symbol": "CLAUDIA"
+  },
+  "0x036f478ed2e85e060c08104fb4223f2c8eae8822": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-05T18:25:08.616200+00:00",
+    "name": "Silly Cat",
+    "symbol": "SC"
+  },
+  "0x11d1e893caf71ae355ff6901b114030bd728a72c": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-05T18:25:10.140407+00:00",
+    "name": "p=nis",
+    "symbol": "P=NIS"
   }
 }
