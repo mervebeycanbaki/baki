@@ -462,5 +462,19 @@
     "alert_at": "2026-12-05T19:24:53.143755+00:00",
     "name": "SafeDoge",
     "symbol": "SAFE"
+  },
+  "0x70ad0572dc193f1b8a1eee803f8fb7ad4594221e": {
+    "alert_score": 62,
+    "score_version": 5,
+    "alert_at": "2026-12-05T20:25:04.692133+00:00",
+    "name": "元宇宙",
+    "symbol": "元宇宙"
+  },
+  "0x542829e163560005b87b6e94826b5d89f70cbb98": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-05T20:25:06.039121+00:00",
+    "name": "PandaViking V3",
+    "symbol": "PV"
   }
 }
