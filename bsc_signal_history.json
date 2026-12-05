@@ -392,5 +392,12 @@
     "alert_at": "2026-12-05T04:24:47.549913+00:00",
     "name": "DiamondCat",
     "symbol": "DIA"
+  },
+  "0x13201f15273b4a2c104c246b88b4589a7cfe690c": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-05T05:25:03.990978+00:00",
+    "name": "🍜FlokiBring",
+    "symbol": "🍜FLOK"
   }
 }
