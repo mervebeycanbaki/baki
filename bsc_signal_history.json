@@ -399,5 +399,12 @@
     "alert_at": "2026-12-05T05:25:03.990978+00:00",
     "name": "🍜FlokiBring",
     "symbol": "🍜FLOK"
+  },
+  "0x2ee9851934cdef423256594eee6bf0993decaa85": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-05T06:25:08.985275+00:00",
+    "name": "Bear BNB",
+    "symbol": "BB"
   }
 }
