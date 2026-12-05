@@ -434,5 +434,12 @@
     "alert_at": "2026-12-05T14:29:07.649777+00:00",
     "name": "miao biao",
     "symbol": "miao"
+  },
+  "0x82f491a3531b3d58fd724836e4d4e3ef028f25ff": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-05T17:25:09.950686+00:00",
+    "name": "Claudia",
+    "symbol": "CLAUDIA"
   }
 }
