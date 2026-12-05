@@ -371,5 +371,19 @@
     "alert_at": "2026-12-05T01:25:08.128480+00:00",
     "name": "👑CashChain Plus",
     "symbol": "👑CASH"
+  },
+  "0x1bd9acf96eec3855f5d12d3d4f5f4c22c12251ee": {
+    "alert_score": 62,
+    "score_version": 5,
+    "alert_at": "2026-12-05T03:25:06.369575+00:00",
+    "name": "RealApe Classic🦊",
+    "symbol": "RC🦊"
+  },
+  "0xec8b3a8b169818ed4512ec3468c943256646f77b": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-05T03:25:07.648383+00:00",
+    "name": "PepeSwap Max",
+    "symbol": "PM"
   }
 }
