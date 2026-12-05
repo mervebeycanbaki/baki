@@ -406,5 +406,12 @@
     "alert_at": "2026-12-05T06:25:08.985275+00:00",
     "name": "Bear BNB",
     "symbol": "BB"
+  },
+  "0x1ea02a90645718470e2b27c15b4e7957aa2c849b": {
+    "alert_score": 64,
+    "score_version": 5,
+    "alert_at": "2026-12-05T09:24:52.974892+00:00",
+    "name": "智能币🐲",
+    "symbol": "智能币🐲"
   }
 }
