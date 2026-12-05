@@ -364,5 +364,12 @@
     "alert_at": "2026-12-05T00:24:47.068194+00:00",
     "name": "好运",
     "symbol": "好运"
+  },
+  "0x44cf01d449b0a75b3fb0d5881e6be3fd49d39637": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-05T01:25:08.128480+00:00",
+    "name": "👑CashChain Plus",
+    "symbol": "👑CASH"
   }
 }
