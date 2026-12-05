@@ -357,5 +357,12 @@
     "alert_at": "2026-12-04T23:24:55.796960+00:00",
     "name": "GangCash",
     "symbol": "GANG"
+  },
+  "0xd04c6246d2ec76b9476af5d388f7baa2d690957e": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-05T00:24:47.068194+00:00",
+    "name": "好运",
+    "symbol": "好运"
   }
 }
