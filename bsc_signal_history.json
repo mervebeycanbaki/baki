@@ -420,5 +420,12 @@
     "alert_at": "2026-12-05T12:25:10.280453+00:00",
     "name": "p=nis",
     "symbol": "P=NIS"
+  },
+  "0x961f5729580dab98f1ab0879fb4571d57b3b3974": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-05T13:25:11.792955+00:00",
+    "name": "Quantum Inu",
+    "symbol": "QI"
   }
 }
