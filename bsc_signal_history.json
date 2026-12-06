@@ -546,5 +546,12 @@
     "alert_at": "2026-12-06T17:24:47.629519+00:00",
     "name": "Blip",
     "symbol": "Blip"
+  },
+  "0xe28d9809895e24408a2d4b592641d48b57b2bf8e": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-06T21:24:46.804699+00:00",
+    "name": "Galaxy Dog",
+    "symbol": "GALA"
   }
 }
