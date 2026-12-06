@@ -483,5 +483,12 @@
     "alert_at": "2026-12-05T23:25:10.267521+00:00",
     "name": "Mini SMART",
     "symbol": "MS"
+  },
+  "0x0bf43e516164f7d3b7c75bfb7330dcd52fe5fa11": {
+    "alert_score": 56,
+    "score_version": 5,
+    "alert_at": "2026-12-06T00:25:10.728610+00:00",
+    "name": "熊猫社区❤️",
+    "symbol": "熊猫社区❤️"
   }
 }
