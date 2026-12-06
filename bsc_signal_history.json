@@ -553,5 +553,12 @@
     "alert_at": "2026-12-06T21:24:46.804699+00:00",
     "name": "Galaxy Dog",
     "symbol": "GALA"
+  },
+  "0x636584e0a7788192b85c8d163d34f3597c3da29c": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-06T22:25:08.752201+00:00",
+    "name": "熊猫币",
+    "symbol": "熊猫币"
   }
 }
