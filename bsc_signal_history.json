@@ -511,5 +511,12 @@
     "alert_at": "2026-12-06T11:25:10.667010+00:00",
     "name": "Asian Lives Matter",
     "symbol": "ALM"
+  },
+  "0xd5b838d128c8de8f4bda7540f4d43454fb11b6c2": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-06T12:13:53.316327+00:00",
+    "name": "GPT Classic",
+    "symbol": "GPT"
   }
 }
