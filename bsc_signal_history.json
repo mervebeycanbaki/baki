@@ -539,5 +539,12 @@
     "alert_at": "2026-12-06T16:25:04.599418+00:00",
     "name": "射手座",
     "symbol": "射手座"
+  },
+  "0x7827e73f667aa420d4c91b650557cf912be2474f": {
+    "alert_score": 64,
+    "score_version": 5,
+    "alert_at": "2026-12-06T17:24:47.629519+00:00",
+    "name": "Blip",
+    "symbol": "Blip"
   }
 }
