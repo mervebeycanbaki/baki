@@ -525,5 +525,19 @@
     "alert_at": "2026-12-06T15:25:04.075278+00:00",
     "name": "ni hao cat",
     "symbol": "mihao"
+  },
+  "0x654f81c47998e6ca1049a4781a24d66333905334": {
+    "alert_score": 61,
+    "score_version": 5,
+    "alert_at": "2026-12-06T16:25:03.114982+00:00",
+    "name": "ni hao cat",
+    "symbol": "mihao"
+  },
+  "0xc63e4bf03e0f18943ae125f1b1254c89ec689ffe": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-06T16:25:04.599418+00:00",
+    "name": "射手座",
+    "symbol": "射手座"
   }
 }
