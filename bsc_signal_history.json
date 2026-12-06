@@ -518,5 +518,12 @@
     "alert_at": "2026-12-06T12:13:53.316327+00:00",
     "name": "GPT Classic",
     "symbol": "GPT"
+  },
+  "0x70843af95e0581aa2283bfbe7619b1804fb4c746": {
+    "alert_score": 58,
+    "score_version": 5,
+    "alert_at": "2026-12-06T15:25:04.075278+00:00",
+    "name": "ni hao cat",
+    "symbol": "mihao"
   }
 }
