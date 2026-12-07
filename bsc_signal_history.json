@@ -602,5 +602,12 @@
     "alert_at": "2026-12-07T14:23:54.894482+00:00",
     "name": "DogAndy",
     "symbol": "DOGA"
+  },
+  "0xa2ea1230abfc9cbf13de17e786a51ae5ac0eeac2": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-07T16:25:06.633928+00:00",
+    "name": "Wrapped wQ V3",
+    "symbol": "wQ"
   }
 }
