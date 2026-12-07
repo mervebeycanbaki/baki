@@ -560,5 +560,12 @@
     "alert_at": "2026-12-06T22:25:08.752201+00:00",
     "name": "熊猫币",
     "symbol": "熊猫币"
+  },
+  "0x60e4a3847f6b89905a5baeff240140c88c1a19b5": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-07T01:25:10.544374+00:00",
+    "name": "Musk",
+    "symbol": "MUS"
   }
 }
