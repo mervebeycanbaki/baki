@@ -609,5 +609,26 @@
     "alert_at": "2026-12-07T16:25:06.633928+00:00",
     "name": "Wrapped wQ V3",
     "symbol": "wQ"
+  },
+  "0x19d896e8197a4562eb30a260dc3c7d268616e9fb": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-07T22:25:07.968723+00:00",
+    "name": "Incorrect Targeting",
+    "symbol": "INCORRECT"
+  },
+  "0x8ee8517b832c78f7b47a3ebe880474a9c2ad5806": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-07T22:25:09.478675+00:00",
+    "name": "AppToken",
+    "symbol": "APPT"
+  },
+  "0xed918a2cf378f781bd5699a237845057d85e9c45": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-07T22:25:10.997871+00:00",
+    "name": "Super",
+    "symbol": "SUPE"
   }
 }
