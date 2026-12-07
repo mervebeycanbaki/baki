@@ -630,5 +630,12 @@
     "alert_at": "2026-12-07T22:25:10.997871+00:00",
     "name": "Super",
     "symbol": "SUPE"
+  },
+  "0x28f8e4510cb63b7c650e24e1e1b20fc92dd0a287": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-07T23:25:08.260148+00:00",
+    "name": "Floki Popcat🪙",
+    "symbol": "FP🪙"
   }
 }
