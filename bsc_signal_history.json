@@ -581,5 +581,12 @@
     "alert_at": "2026-12-07T06:25:06.128425+00:00",
     "name": "Habibi",
     "symbol": "HABIBI"
+  },
+  "0x2abeda81287005943eadf51256b38b1734b817c5": {
+    "alert_score": 66,
+    "score_version": 5,
+    "alert_at": "2026-12-07T07:25:09.501756+00:00",
+    "name": "MarsCash",
+    "symbol": "MARS"
   }
 }
