@@ -588,5 +588,12 @@
     "alert_at": "2026-12-07T07:25:09.501756+00:00",
     "name": "MarsCash",
     "symbol": "MARS"
+  },
+  "0x96df4b7a9201979b6d35b2338f36b6bfd84d85b1": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-07T09:25:09.844300+00:00",
+    "name": "WBSClives Max",
+    "symbol": "WBSC"
   }
 }
