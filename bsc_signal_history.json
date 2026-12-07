@@ -567,5 +567,19 @@
     "alert_at": "2026-12-07T01:25:10.544374+00:00",
     "name": "Musk",
     "symbol": "MUS"
+  },
+  "0x13ddd47cbc23eebaea248f03844dc9482682229b": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-07T06:25:04.812225+00:00",
+    "name": "🌟兔子",
+    "symbol": "🌟兔子"
+  },
+  "0xeafeaa29b2d4ecbfac69d9831419bf34fa3fa5bc": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-07T06:25:06.128425+00:00",
+    "name": "Habibi",
+    "symbol": "HABIBI"
   }
 }
