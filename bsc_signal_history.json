@@ -595,5 +595,12 @@
     "alert_at": "2026-12-07T09:25:09.844300+00:00",
     "name": "WBSClives Max",
     "symbol": "WBSC"
+  },
+  "0xd3c170a3eaa7c2f74aa0ab33ee9cf3985d5a0ec6": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-07T14:23:54.894482+00:00",
+    "name": "DogAndy",
+    "symbol": "DOGA"
   }
 }
