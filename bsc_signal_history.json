@@ -665,5 +665,12 @@
     "alert_at": "2026-12-08T03:25:07.670354+00:00",
     "name": "GPTCAT🦅",
     "symbol": "GPTC🦅"
+  },
+  "0x5e8f2c00d95e500c7abe8156faa9c59507627c5b": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-08T08:25:10.727685+00:00",
+    "name": "🍜本命年摩羯座",
+    "symbol": "🍜本命年摩"
   }
 }
