@@ -707,5 +707,12 @@
     "alert_at": "2026-12-08T15:39:42.833970+00:00",
     "name": "🐱兄弟",
     "symbol": "🐱兄弟"
+  },
+  "0x1bda2a8c1d8482ae94a709cb857b72b41354e836": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-08T17:25:06.141444+00:00",
+    "name": "Asian Lives Matter",
+    "symbol": "ALM"
   }
 }
