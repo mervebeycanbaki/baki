@@ -700,5 +700,12 @@
     "alert_at": "2026-12-08T12:25:11.038010+00:00",
     "name": "GTA VI",
     "symbol": "GTA6"
+  },
+  "0x1ed41d186a3df5824e64ad435600da87bc6ff811": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-08T15:39:42.833970+00:00",
+    "name": "🐱兄弟",
+    "symbol": "🐱兄弟"
   }
 }
