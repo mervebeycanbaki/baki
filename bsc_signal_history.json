@@ -637,5 +637,12 @@
     "alert_at": "2026-12-07T23:25:08.260148+00:00",
     "name": "Floki Popcat🪙",
     "symbol": "FP🪙"
+  },
+  "0xbeb66605591bf1c0de0499dc1d52221cf59d6b1c": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-08T00:25:08.937074+00:00",
+    "name": "Miaomiaocoin",
+    "symbol": "喵喵"
   }
 }
