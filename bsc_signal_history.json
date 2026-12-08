@@ -686,5 +686,12 @@
     "alert_at": "2026-12-08T09:25:04.326389+00:00",
     "name": "老虎币",
     "symbol": "老虎币"
+  },
+  "0xeef54fd1148a1ca25f2847ce2467b45d49e3fae3": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-08T11:25:10.774997+00:00",
+    "name": "🚀TrumpChain",
+    "symbol": "🚀TRU"
   }
 }
