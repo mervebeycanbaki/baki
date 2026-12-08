@@ -721,5 +721,12 @@
     "alert_at": "2026-12-08T20:25:09.948017+00:00",
     "name": "SamuraiArmy❤️",
     "symbol": "SAMU❤️"
+  },
+  "0x8c4566e93979f65a076c2360d166c4a6799f7777": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-08T23:25:04.975075+00:00",
+    "name": "Scarab",
+    "symbol": "屎壳郎"
   }
 }
