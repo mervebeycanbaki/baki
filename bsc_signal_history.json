@@ -651,5 +651,19 @@
     "alert_at": "2026-12-08T02:25:10.742803+00:00",
     "name": "Pirate Musk",
     "symbol": "PM"
+  },
+  "0x52eba79ef0ca1e02803ac5b72fef6046b21cf783": {
+    "alert_score": 66,
+    "score_version": 5,
+    "alert_at": "2026-12-08T03:25:06.163387+00:00",
+    "name": "SamuraiDAO",
+    "symbol": "SAM"
+  },
+  "0x7f0e08156f90bad06f87e61384cbe22c4e141c45": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-08T03:25:07.670354+00:00",
+    "name": "GPTCAT🦅",
+    "symbol": "GPTC🦅"
   }
 }
