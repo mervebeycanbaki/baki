@@ -714,5 +714,12 @@
     "alert_at": "2026-12-08T17:25:06.141444+00:00",
     "name": "Asian Lives Matter",
     "symbol": "ALM"
+  },
+  "0x0a106ce1d528fdbe1c818cc6cd9692d3150c400d": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-08T20:25:09.948017+00:00",
+    "name": "SamuraiArmy❤️",
+    "symbol": "SAMU❤️"
   }
 }
