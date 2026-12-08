@@ -693,5 +693,12 @@
     "alert_at": "2026-12-08T11:25:10.774997+00:00",
     "name": "🚀TrumpChain",
     "symbol": "🚀TRU"
+  },
+  "0x39f6160b7ea655e6e5da1a954450a7732827ffe4": {
+    "alert_score": 65,
+    "score_version": 5,
+    "alert_at": "2026-12-08T12:25:11.038010+00:00",
+    "name": "GTA VI",
+    "symbol": "GTA6"
   }
 }
