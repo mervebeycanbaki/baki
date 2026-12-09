@@ -763,5 +763,12 @@
     "alert_at": "2026-12-09T11:25:03.227714+00:00",
     "name": "Saturn",
     "symbol": "STRN"
+  },
+  "0xf9973eb58045da17066bc8fc4807602852547777": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-09T14:25:03.218808+00:00",
+    "name": "Flap Quantum Index",
+    "symbol": "FQI"
   }
 }
