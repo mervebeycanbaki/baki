@@ -749,5 +749,12 @@
     "alert_at": "2026-12-09T03:25:09.551567+00:00",
     "name": "Justice for Liang Jie Cai",
     "symbol": "梁杰才"
+  },
+  "0xdccb9b4bf0e847b36dc3c082e6cfaf0e05999935": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-09T09:25:03.332385+00:00",
+    "name": "Justice for Liang Jie Cai",
+    "symbol": "梁杰才"
   }
 }
