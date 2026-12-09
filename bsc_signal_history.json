@@ -728,5 +728,12 @@
     "alert_at": "2026-12-08T23:25:04.975075+00:00",
     "name": "Scarab",
     "symbol": "屎壳郎"
+  },
+  "0xc8c2ac9951b7797d06f8fd62aef517269005ad52": {
+    "alert_score": 61,
+    "score_version": 5,
+    "alert_at": "2026-12-09T01:56:38.187302+00:00",
+    "name": "SuperChain Max",
+    "symbol": "SUPE"
   }
 }
