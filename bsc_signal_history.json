@@ -742,5 +742,12 @@
     "alert_at": "2026-12-09T02:25:10.735656+00:00",
     "name": "Asian Lives Matter",
     "symbol": "ALM"
+  },
+  "0xd5a07faddbad6be2d3e5aa26688368ce56e7c8ee": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-09T03:25:09.551567+00:00",
+    "name": "Justice for Liang Jie Cai",
+    "symbol": "梁杰才"
   }
 }
