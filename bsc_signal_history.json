@@ -756,5 +756,12 @@
     "alert_at": "2026-12-09T09:25:03.332385+00:00",
     "name": "Justice for Liang Jie Cai",
     "symbol": "梁杰才"
+  },
+  "0x9b0189b80c7041c98ce354531e039b8f0fa7258d": {
+    "alert_score": 67,
+    "score_version": 5,
+    "alert_at": "2026-12-09T11:25:03.227714+00:00",
+    "name": "Saturn",
+    "symbol": "STRN"
   }
 }
