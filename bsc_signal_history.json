@@ -770,5 +770,12 @@
     "alert_at": "2026-12-09T14:25:03.218808+00:00",
     "name": "Flap Quantum Index",
     "symbol": "FQI"
+  },
+  "0xd8c7f424a4b972958c4958c1816e5d6682a7fd13": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-09T15:24:27.913847+00:00",
+    "name": "双子座妈妈",
+    "symbol": "双子座妈"
   }
 }
