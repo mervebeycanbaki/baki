@@ -791,5 +791,12 @@
     "alert_at": "2026-12-10T19:25:04.746913+00:00",
     "name": "KingSwap",
     "symbol": "KIN"
+  },
+  "0x40b3a0d70a4619426613c7370b0de69d22a679e7": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-10T22:25:06.132623+00:00",
+    "name": "MiniCoin🐱",
+    "symbol": "MIN🐱"
   }
 }
