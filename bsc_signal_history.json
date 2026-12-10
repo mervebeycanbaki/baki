@@ -777,5 +777,12 @@
     "alert_at": "2026-12-09T15:24:27.913847+00:00",
     "name": "双子座妈妈",
     "symbol": "双子座妈"
+  },
+  "0x726f0d6fe36b810115b4bfa3c52f280c427a121c": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-10T17:24:53.926591+00:00",
+    "name": "Cycle V2🪙",
+    "symbol": "CV🪙"
   }
 }
