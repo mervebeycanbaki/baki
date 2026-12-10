@@ -784,5 +784,12 @@
     "alert_at": "2026-12-10T17:24:53.926591+00:00",
     "name": "Cycle V2🪙",
     "symbol": "CV🪙"
+  },
+  "0x05217cfb4769137e0c4f047249a82a98ecd231a8": {
+    "alert_score": 67,
+    "score_version": 5,
+    "alert_at": "2026-12-10T19:25:04.746913+00:00",
+    "name": "KingSwap",
+    "symbol": "KIN"
   }
 }
