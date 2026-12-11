@@ -798,5 +798,12 @@
     "alert_at": "2026-12-10T22:25:06.132623+00:00",
     "name": "MiniCoin🐱",
     "symbol": "MIN🐱"
+  },
+  "0xe540d14436b4e95e72eabfe913c87e7a9f9818bc": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-11T05:25:16.189022+00:00",
+    "name": "Broccoli",
+    "symbol": "BROCCOLI"
   }
 }
