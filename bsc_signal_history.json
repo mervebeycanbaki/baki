@@ -805,5 +805,12 @@
     "alert_at": "2026-12-11T05:25:16.189022+00:00",
     "name": "Broccoli",
     "symbol": "BROCCOLI"
+  },
+  "0xbe789d8950900d2d54366d922d8dc2865d7f4a33": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-11T19:24:23.494332+00:00",
+    "name": "银行",
+    "symbol": "银行"
   }
 }
