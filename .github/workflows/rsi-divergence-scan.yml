@@ -3,6 +3,12 @@ name: RSI Divergence Scanner
 
 on:
   workflow_dispatch:
+    inputs:
+      chat_id:
+        description: "Telegram chat ID"
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -54,3 +60,78 @@ jobs:
             git commit -m "RSI coklu zaman dilimi raporu guncellendi"
             git push
           fi
+
+      - name: Guncel RSI raporunu Telegram'a gonder
+        if: ${{ inputs.chat_id != '' }}
+        env:
+          CHAT_ID: ${{ inputs.chat_id }}
+          CALLBACK_SECRET: ${{ secrets.RSI_CALLBACK_SECRET }}
+          CALLBACK_URL: https://coin-sinyal-bot.kbaki6107.workers.dev/rsi-callback
+          REPORT_PATH: reports/rsi_divergence_latest.txt
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          with open(os.environ["REPORT_PATH"], "r", encoding="utf-8") as f:
+              report = f.read()
+
+          if not report.strip():
+              raise RuntimeError("RSI raporu bos.")
+
+          payload = {
+              "chat_id": os.environ["CHAT_ID"],
+              "status": "success",
+              "report": report,
+              "run_id": os.environ["RUN_ID"]
+          }
+
+          request = urllib.request.Request(
+              os.environ["CALLBACK_URL"],
+              data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+              headers={
+                  "Content-Type": "application/json",
+                  "X-RSI-CALLBACK-SECRET": os.environ["CALLBACK_SECRET"]
+              },
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print("Telegram rapor iletimi:", response.status)
+              print(response.read().decode("utf-8", "replace"))
+          PY
+
+      - name: Tarama hatasini Telegram'a bildir
+        if: ${{ failure() && inputs.chat_id != '' }}
+        env:
+          CHAT_ID: ${{ inputs.chat_id }}
+          CALLBACK_SECRET: ${{ secrets.RSI_CALLBACK_SECRET }}
+          CALLBACK_URL: https://coin-sinyal-bot.kbaki6107.workers.dev/rsi-callback
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          payload = {
+              "chat_id": os.environ["CHAT_ID"],
+              "status": "failed",
+              "run_id": os.environ["RUN_ID"]
+          }
+
+          request = urllib.request.Request(
+              os.environ["CALLBACK_URL"],
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Content-Type": "application/json",
+                  "X-RSI-CALLBACK-SECRET": os.environ["CALLBACK_SECRET"]
+              },
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print("Hata bildirimi:", response.status)
+          PY
