@@ -861,5 +861,12 @@
     "alert_at": "2026-12-12T21:25:11.216982+00:00",
     "name": "Asian Lives Matter",
     "symbol": "ALM"
+  },
+  "0x89801f3bbd59361f4ffa98cf7c5c85efc5df7777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-12T22:26:41.320893+00:00",
+    "name": "贪吃猫",
+    "symbol": "贪吃猫"
   }
 }
