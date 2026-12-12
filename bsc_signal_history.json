@@ -847,5 +847,12 @@
     "alert_at": "2026-12-12T14:25:04.914192+00:00",
     "name": "CLOUT",
     "symbol": "CLOUT"
+  },
+  "0x60ef9d1b2e08d9bd9a7d5e27380fbb177db8d194": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-12T17:25:08.225955+00:00",
+    "name": "AndyFi🐲",
+    "symbol": "ANDY🐲"
   }
 }
