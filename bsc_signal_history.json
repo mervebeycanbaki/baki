@@ -819,5 +819,12 @@
     "alert_at": "2026-12-11T22:24:47.694406+00:00",
     "name": "团结就是力量",
     "symbol": "团结"
+  },
+  "0x56e0f12817d4c3fd0166a43edb04e8e614b35792": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-12T01:25:09.325926+00:00",
+    "name": "PhoenixPhoenix",
+    "symbol": "PHO"
   }
 }
