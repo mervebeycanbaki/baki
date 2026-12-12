@@ -840,5 +840,12 @@
     "alert_at": "2026-12-12T11:25:04.072120+00:00",
     "name": "The Final Form Goat",
     "symbol": "SheepCZ"
+  },
+  "0x12b3ec00b36140f8445383b7d08688dd9ece5d55": {
+    "alert_score": 58,
+    "score_version": 5,
+    "alert_at": "2026-12-12T14:25:04.914192+00:00",
+    "name": "CLOUT",
+    "symbol": "CLOUT"
   }
 }
