@@ -1,5 +1,5 @@
 COIN SINYAL - RSI UYUMSUZLUK RAPORU
-Tarama zamani: 2026-12-12 19:54 UTC
+Tarama zamani: 2026-12-12 20:25 UTC
 CMC kaynak dosyasi: 2026-12-11.csv
 Toplam CMC coin: 1000
 Binance USDT aday coin: 387
@@ -23,152 +23,147 @@ MATCHED_TICKER_CANDIDATE: 387
 NO_ACTIVE_USDT_SPOT_PAIR: 592
 
 GENEL SONUC
-Toplam aktif uyumsuzluk: 66
-Bu taramada yeni sinyal: 0
+Toplam aktif uyumsuzluk: 63
+Bu taramada yeni sinyal: 19
 Veri hatasi / atlanan istek: 0
 
 ZAMAN DILIMI MATRISI
 3/3 pozitif uyum: 0
 2/3 pozitif uyum: 0
-1/3 pozitif sinyal: 7
+1/3 pozitif sinyal: 9
 3/3 negatif uyum: 0
-2/3 negatif uyum: 2
-1/3 negatif sinyal: 53
+2/3 negatif uyum: 1
+1/3 negatif sinyal: 50
 Celiski: 1
-Sinyal yok: 324
+Sinyal yok: 326
 
 AKTIF COINLER - VAR / YOK
-Daha once bildirildi | FLOW (FLOWUSDT) | 4S: VAR (Normal Negatif) | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 2/3 NEGATIF UYUM
-Daha once bildirildi | SPELL (SPELLUSDT) | 4S: VAR (Gizli Negatif) | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 2/3 NEGATIF UYUM
+YENI | GENIUS (GENIUSUSDT) | 4S: VAR (Normal Negatif) | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 2/3 NEGATIF UYUM
 Daha once bildirildi | RARE (RAREUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: VAR (Normal Pozitif) | SONUC: CELISKILI
+YENI | AAVE (AAVEUSDT) | 4S: VAR (Gizli Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | ANIME (ANIMEUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | ARB (ARBUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | ARK (ARKUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | AXS (AXSUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | BOME (BOMEUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | BABY (BABYUSDT) | 4S: VAR (Normal Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | BCH (BCHUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | C (CUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | LINK (LINKUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | CHR (CHRUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | EIGEN (EIGENUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | ENSO (ENSOUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | ENA (ENAUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | FLOKI (FLOKIUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | FTT (FTTUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+Daha once bildirildi | FLOW (FLOWUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | FOGO (FOGOUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | GMT (GMTUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | GENIUS (GENIUSUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | GPS (GPSUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | HOLO (HOLOUSDT) | 4S: VAR (Normal Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | ZEN (ZENUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | HUMA (HUMAUSDT) | 4S: VAR (Normal Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | IQ (IQUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | ILV (ILVUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | INIT (INITUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | KSM (KSMUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | LINEA (LINEAUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | LISTA (LISTAUSDT) | 4S: VAR (Normal Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | LPT (LPTUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | BARD (BARDUSDT) | 4S: YOK | 1G: YOK | 1Hf: VAR (Normal Negatif) | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | LUMIA (LUMIAUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | ME (MEUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | MANTA (MANTAUSDT) | 4S: VAR (Normal Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | MARSCOIN (MARSCOINUSDT) | 4S: VAR (Normal Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | MOVE (MOVEUSDT) | 4S: YOK | 1G: VAR (Normal Pozitif) | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | SHELL (SHELLUSDT) | 4S: YOK | 1G: YOK | 1Hf: VAR (Normal Pozitif) | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | NEAR (NEARUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | NXPC (NXPCUSDT) | 4S: YOK | 1G: YOK | 1Hf: VAR (Gizli Negatif) | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | NEO (NEOUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | NEXO (NEXOUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | TRUMP (TRUMPUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | PAXG (PAXGUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | PNUT (PNUTUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | PENDLE (PENDLEUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | PEPE (PEPEUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | PHA (PHAUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | PROM (PROMUSDT) | 4S: VAR (Gizli Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
-Daha once bildirildi | PYTH (PYTHUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | QTUM (QTUMUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | XPL (XPLUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | POLYX (POLYXUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | PUNDIX (PUNDIXUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | QKC (QKCUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | RLUSD (RLUSDUSDT) | 4S: YOK | 1G: YOK | 1Hf: VAR (Gizli Pozitif) | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | SEI (SEIUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | CTK (CTKUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | SC (SCUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | SOMI (SOMIUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | PROVE (PROVEUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | SUN (SUNUSDT) | 4S: VAR (Normal Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
+Daha once bildirildi | SPELL (SPELLUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | PROVE (PROVEUSDT) | 4S: VAR (Normal Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | SNX (SNXUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | RUNE (RUNEUSDT) | 4S: VAR (Normal Pozitif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | LUNC (LUNCUSDT) | 4S: YOK | 1G: YOK | 1Hf: VAR (Gizli Pozitif) | SONUC: 1/3 POZITIF SINYAL
 Daha once bildirildi | XTZ (XTZUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | THETA (THETAUSDT) | 4S: VAR (Normal Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | MAGIC (MAGICUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | TURBO (TURBOUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | UNI (UNIUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | VET (VETUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | WLD (WLDUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
+YENI | WLFI (WLFIUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | XAI (XAIUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | YFI (YFIUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 Daha once bildirildi | ZK (ZKUSDT) | 4S: YOK | 1G: VAR (Gizli Negatif) | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | ETHFI (ETHFIUSDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
-Daha once bildirildi | 牛来 (牛来USDT) | 4S: VAR (Gizli Negatif) | 1G: YOK | 1Hf: YOK | SONUC: 1/3 NEGATIF SINYAL
 
 DETAYLI SINYALLER
+YENI | AAVE | 4 Saat | Gizli Pozitif | Fiyat: 83.03 -> 86.38 | RSI: 51.73 -> 43.26 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | ANIME | 1 Gun | Gizli Negatif | Fiyat: 0.002289 -> 0.002084 | RSI: 33.32 -> 43.82 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | ARB | 4 Saat | Gizli Negatif | Fiyat: 0.1047 -> 0.1044 | RSI: 43.49 -> 47.81 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
+YENI | ARK | 4 Saat | Gizli Negatif | Fiyat: 0.1265 -> 0.1153 | RSI: 39.78 -> 62.14 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
+YENI | AXS | 4 Saat | Gizli Negatif | Fiyat: 0.531 -> 0.519 | RSI: 42.40 -> 44.09 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | BOME | 1 Gun | Gizli Negatif | Fiyat: 0.0005111 -> 0.0004619 | RSI: 30.65 -> 36.76 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | BABY | 4 Saat | Normal Pozitif | Fiyat: 0.00517 -> 0.0051 | RSI: 20.92 -> 48.88 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | BCH | 1 Gun | Gizli Negatif | Fiyat: 220 -> 193.6 | RSI: 38.18 -> 40.30 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | C | 4 Saat | Gizli Negatif | Fiyat: 0.0516 -> 0.0515 | RSI: 51.08 -> 55.43 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
+YENI | LINK | 4 Saat | Gizli Negatif | Fiyat: 7.587 -> 7.297 | RSI: 36.43 -> 47.08 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | CHR | 1 Gun | Gizli Negatif | Fiyat: 0.0136 -> 0.01174 | RSI: 36.74 -> 39.88 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | EIGEN | 4 Saat | Gizli Negatif | Fiyat: 0.0716 -> 0.0682 | RSI: 37.79 -> 43.54 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | ENSO | 1 Gun | Gizli Negatif | Fiyat: 0.417 -> 0.336 | RSI: 35.88 -> 39.46 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | ENA | 1 Gun | Gizli Negatif | Fiyat: 0.1155 -> 0.1129 | RSI: 27.18 -> 48.89 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | FLOKI | 4 Saat | Gizli Negatif | Fiyat: 1.465e-05 -> 1.437e-05 | RSI: 42.16 -> 48.80 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | FTT | 4 Saat | Gizli Negatif | Fiyat: 0.1494 -> 0.1489 | RSI: 47.34 -> 49.50 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | FLOW | 1 Gun | Gizli Negatif | Fiyat: 0.01579 -> 0.01254 | RSI: 24.41 -> 29.41 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | FLOW | 4 Saat | Normal Negatif | Fiyat: 0.0124 -> 0.01242 | RSI: 56.25 -> 53.05 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | FOGO | 1 Gun | Gizli Negatif | Fiyat: 0.00183 -> 0.00128 | RSI: 24.42 -> 30.64 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | GMT | 1 Gun | Gizli Negatif | Fiyat: 0.0073 -> 0.00454 | RSI: 31.22 -> 35.51 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | GENIUS | 1 Gun | Gizli Negatif | Fiyat: 0.3086 -> 0.283 | RSI: 44.81 -> 51.31 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | GENIUS | 4 Saat | Normal Negatif | Fiyat: 0.259 -> 0.273 | RSI: 55.44 -> 44.65 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | GPS | 1 Gun | Gizli Negatif | Fiyat: 0.00878 -> 0.00735 | RSI: 36.35 -> 38.58 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | HOLO | 4 Saat | Normal Negatif | Fiyat: 0.0342 -> 0.0343 | RSI: 54.83 -> 51.11 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | ZEN | 1 Gun | Gizli Negatif | Fiyat: 3.987 -> 3.568 | RSI: 24.25 -> 32.27 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | HUMA | 4 Saat | Normal Pozitif | Fiyat: 0.0051 -> 0.00497 | RSI: 41.33 -> 43.58 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | IQ | 1 Gun | Gizli Negatif | Fiyat: 0.000674 -> 0.000555 | RSI: 34.06 -> 36.99 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | ILV | 1 Gun | Gizli Negatif | Fiyat: 2.36 -> 2.02 | RSI: 30.47 -> 34.30 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | INIT | 1 Gun | Gizli Negatif | Fiyat: 0.395 -> 0.17132 | RSI: 47.51 -> 59.17 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | KSM | 1 Gun | Gizli Negatif | Fiyat: 2.83 -> 2.15 | RSI: 25.87 -> 28.45 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | LINEA | 1 Gun | Gizli Negatif | Fiyat: 0.002447 -> 0.002025 | RSI: 39.91 -> 51.98 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | LISTA | 4 Saat | Normal Pozitif | Fiyat: 0.0768 -> 0.0763 | RSI: 43.13 -> 44.77 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | LPT | 1 Gun | Gizli Negatif | Fiyat: 1.556 -> 1.125 | RSI: 33.10 -> 37.33 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | BARD | 1 Hafta | Normal Negatif | Fiyat: 0.154 -> 0.1799 | RSI: 32.67 -> 30.05 | Pivot: 2026-11-09 00:00 UTC | Onay: 2026-12-06 23:59 UTC
-ESKI | LUMIA | 4 Saat | Gizli Negatif | Fiyat: 0.0436 -> 0.0408 | RSI: 46.92 -> 51.61 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | ME | 1 Gun | Gizli Negatif | Fiyat: 0.04074 -> 0.02978 | RSI: 27.21 -> 34.67 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | MANTA | 4 Saat | Normal Negatif | Fiyat: 0.0303 -> 0.03071 | RSI: 59.70 -> 54.78 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | MARSCOIN | 4 Saat | Normal Negatif | Fiyat: 0.0411 -> 0.0426 | RSI: 64.98 -> 62.40 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | MOVE | 1 Gun | Normal Pozitif | Fiyat: 0.004278 -> 0.003 | RSI: 23.59 -> 31.52 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | SHELL | 1 Hafta | Normal Pozitif | Fiyat: 0.0195 -> 0.01859 | RSI: 41.12 -> 49.57 | Pivot: 2026-11-09 00:00 UTC | Onay: 2026-12-06 23:59 UTC
 ESKI | NEAR | 1 Gun | Gizli Negatif | Fiyat: 3.166 -> 3.043 | RSI: 38.79 -> 42.43 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | NXPC | 1 Hafta | Gizli Negatif | Fiyat: 0.3893 -> 0.1806 | RSI: 22.47 -> 30.36 | Pivot: 2026-11-09 00:00 UTC | Onay: 2026-12-06 23:59 UTC
 ESKI | NEO | 1 Gun | Gizli Negatif | Fiyat: 1.621 -> 1.424 | RSI: 34.77 -> 38.11 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | NEXO | 4 Saat | Gizli Negatif | Fiyat: 0.555 -> 0.548 | RSI: 50.01 -> 56.26 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | TRUMP | 1 Gun | Gizli Negatif | Fiyat: 0.975 -> 0.784 | RSI: 24.04 -> 36.35 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | PAXG | 4 Saat | Gizli Negatif | Fiyat: 3815.73 -> 3711.08 | RSI: 44.01 -> 48.37 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | PNUT | 1 Gun | Gizli Negatif | Fiyat: 0.0276 -> 0.025 | RSI: 33.98 -> 36.92 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | PENDLE | 4 Saat | Gizli Negatif | Fiyat: 0.982 -> 0.955 | RSI: 38.58 -> 47.86 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
+YENI | PEPE | 4 Saat | Gizli Negatif | Fiyat: 3.74e-06 -> 3.72e-06 | RSI: 50.37 -> 54.33 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | PHA | 1 Gun | Gizli Negatif | Fiyat: 0.0374 -> 0.0267 | RSI: 36.42 -> 38.74 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | PROM | 4 Saat | Gizli Pozitif | Fiyat: 4.773 -> 4.843 | RSI: 64.42 -> 53.98 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | PYTH | 4 Saat | Gizli Negatif | Fiyat: 0.04422 -> 0.04295 | RSI: 53.66 -> 55.64 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | QTUM | 4 Saat | Gizli Negatif | Fiyat: 0.589 -> 0.574 | RSI: 45.39 -> 48.21 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
+YENI | XPL | 4 Saat | Gizli Negatif | Fiyat: 0.02684 -> 0.02656 | RSI: 35.61 -> 49.59 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
+YENI | POLYX | 4 Saat | Gizli Negatif | Fiyat: 0.02217 -> 0.02181 | RSI: 49.26 -> 51.58 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
+YENI | PUNDIX | 4 Saat | Gizli Negatif | Fiyat: 0.0778 -> 0.0669 | RSI: 41.29 -> 55.22 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | QKC | 1 Gun | Gizli Negatif | Fiyat: 0.002038 -> 0.001694 | RSI: 31.05 -> 37.00 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | RLUSD | 1 Hafta | Gizli Pozitif | Fiyat: 0.9984 -> 1.0002 | RSI: 47.78 -> 44.24 | Pivot: 2026-11-09 00:00 UTC | Onay: 2026-12-06 23:59 UTC
 ESKI | SEI | 1 Gun | Gizli Negatif | Fiyat: 0.04035 -> 0.03263 | RSI: 32.42 -> 35.50 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | CTK | 1 Gun | Gizli Negatif | Fiyat: 0.0716 -> 0.0651 | RSI: 33.49 -> 37.55 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | SC | 4 Saat | Gizli Negatif | Fiyat: 0.000543 -> 0.000524 | RSI: 50.25 -> 54.37 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | SOMI | 1 Gun | Gizli Negatif | Fiyat: 0.201 -> 0.1957 | RSI: 51.19 -> 62.30 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | SPELL | 1 Gun | Gizli Negatif | Fiyat: 6.2e-05 -> 5.36e-05 | RSI: 28.73 -> 32.03 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | SPELL | 4 Saat | Gizli Negatif | Fiyat: 5.25e-05 -> 5.14e-05 | RSI: 48.81 -> 51.51 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | PROVE | 4 Saat | Gizli Negatif | Fiyat: 0.1121 -> 0.1004 | RSI: 40.66 -> 43.73 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | SUN | 4 Saat | Normal Pozitif | Fiyat: 0.01295 -> 0.0129 | RSI: 46.12 -> 48.83 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
+YENI | PROVE | 4 Saat | Normal Pozitif | Fiyat: 0.0938 -> 0.0926 | RSI: 35.24 -> 37.00 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | RARE | 1 Gun | Gizli Negatif | Fiyat: 0.01296 -> 0.011 | RSI: 39.28 -> 45.84 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | RARE | 1 Hafta | Normal Pozitif | Fiyat: 0.0109 -> 0.00822 | RSI: 40.07 -> 44.96 | Pivot: 2026-11-09 00:00 UTC | Onay: 2026-12-06 23:59 UTC
 ESKI | SNX | 1 Gun | Gizli Negatif | Fiyat: 0.1662 -> 0.1231 | RSI: 30.97 -> 32.81 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | RUNE | 4 Saat | Normal Pozitif | Fiyat: 0.437 -> 0.433 | RSI: 41.66 -> 43.86 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | LUNC | 1 Hafta | Gizli Pozitif | Fiyat: 3e-05 -> 3.252e-05 | RSI: 40.24 -> 35.57 | Pivot: 2026-11-09 00:00 UTC | Onay: 2026-12-06 23:59 UTC
 ESKI | XTZ | 1 Gun | Gizli Negatif | Fiyat: 0.3173 -> 0.2057 | RSI: 34.32 -> 39.44 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | THETA | 4 Saat | Normal Negatif | Fiyat: 0.122 -> 0.1251 | RSI: 58.83 -> 55.53 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | MAGIC | 1 Gun | Gizli Negatif | Fiyat: 0.0861 -> 0.0776 | RSI: 47.82 -> 54.19 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
 ESKI | TURBO | 1 Gun | Gizli Negatif | Fiyat: 0.000597 -> 0.000521 | RSI: 29.12 -> 34.88 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
+YENI | UNI | 4 Saat | Gizli Negatif | Fiyat: 3.967 -> 3.849 | RSI: 42.64 -> 46.49 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | VET | 1 Gun | Gizli Negatif | Fiyat: 0.005995 -> 0.00458 | RSI: 33.12 -> 35.83 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | WLD | 4 Saat | Gizli Negatif | Fiyat: 0.2076 -> 0.2044 | RSI: 45.77 -> 47.95 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
+YENI | WLFI | 4 Saat | Gizli Negatif | Fiyat: 0.0076 -> 0.0069 | RSI: 29.07 -> 37.71 | Pivot: 2026-12-12 04:00 UTC | Onay: 2026-12-12 19:59 UTC
 ESKI | XAI | 1 Gun | Gizli Negatif | Fiyat: 0.00601 -> 0.00464 | RSI: 33.30 -> 35.06 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | YFI | 4 Saat | Gizli Negatif | Fiyat: 1455 -> 1430 | RSI: 48.47 -> 52.45 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 ESKI | ZK | 1 Gun | Gizli Negatif | Fiyat: 0.00842 -> 0.00764 | RSI: 27.83 -> 41.82 | Pivot: 2026-12-08 00:00 UTC | Onay: 2026-12-11 23:59 UTC
-ESKI | ETHFI | 4 Saat | Gizli Negatif | Fiyat: 0.365 -> 0.3534 | RSI: 42.04 -> 45.68 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
-ESKI | 牛来 | 4 Saat | Gizli Negatif | Fiyat: 0.03664 -> 0.03623 | RSI: 50.97 -> 54.63 | Pivot: 2026-12-12 00:00 UTC | Onay: 2026-12-12 15:59 UTC
 
 NOTLAR
 RSI uyumsuzlugu tek basina AL/SAT emri degildir.
