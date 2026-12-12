@@ -1,5 +1,5 @@
 COIN SINYAL - RSI UYUMSUZLUK RAPORU
-Tarama zamani: 2026-12-12 19:28 UTC
+Tarama zamani: 2026-12-12 19:54 UTC
 CMC kaynak dosyasi: 2026-12-11.csv
 Toplam CMC coin: 1000
 Binance USDT aday coin: 387
