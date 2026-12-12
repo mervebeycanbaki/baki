@@ -826,5 +826,12 @@
     "alert_at": "2026-12-12T01:25:09.325926+00:00",
     "name": "PhoenixPhoenix",
     "symbol": "PHO"
+  },
+  "0xfe47251508b5d8a457f354e7b102ef55ccaa7777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-12T10:24:48.250573+00:00",
+    "name": "Wow",
+    "symbol": "Wow"
   }
 }
