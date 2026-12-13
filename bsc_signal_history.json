@@ -889,5 +889,12 @@
     "alert_at": "2026-12-13T06:25:05.979914+00:00",
     "name": "菜猫猫",
     "symbol": "菜猫猫"
+  },
+  "0xe272891699d7606b7ee76d36c832ef56d9e87777": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-13T07:25:02.628253+00:00",
+    "name": "blah goat",
+    "symbol": "blah"
   }
 }
