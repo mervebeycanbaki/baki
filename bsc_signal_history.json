@@ -910,5 +910,12 @@
     "alert_at": "2026-12-13T14:25:04.198498+00:00",
     "name": "滚雪球 = 复利",
     "symbol": "滚雪球"
+  },
+  "0xc5771767fa470ebd2739b481383effb167e47777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-13T18:25:02.852653+00:00",
+    "name": "Post-Quantum Sheep",
+    "symbol": "PQS"
   }
 }
