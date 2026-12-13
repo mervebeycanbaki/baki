@@ -896,5 +896,12 @@
     "alert_at": "2026-12-13T07:25:02.628253+00:00",
     "name": "blah goat",
     "symbol": "blah"
+  },
+  "0xe2997afa0817f9c0e31c263a043815387cc67777": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-13T12:25:02.981991+00:00",
+    "name": "blah goat",
+    "symbol": "blah"
   }
 }
