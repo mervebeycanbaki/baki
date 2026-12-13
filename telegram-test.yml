@@ -1,0 +1,50 @@
+
+name: Telegram Connection Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Telegram baglantisini test et
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.request
+          import urllib.error
+
+          token = os.environ["BOT_TOKEN"]
+          chat_id = os.environ["CHAT_ID"]
+
+          if not token or not chat_id:
+              raise RuntimeError("Telegram secret eksik.")
+
+          payload = {
+              "chat_id": chat_id,
+              "text": "GitHub Actions Telegram baglanti testi basarili."
+          }
+
+          request = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+              method="POST"
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  print("TELEGRAM BAGLANTISI BASARILI")
+                  print(response.read().decode("utf-8"))
+          except urllib.error.HTTPError as error:
+              print("TELEGRAM HATA KODU:", error.code)
+              print("TELEGRAM ACIKLAMASI:")
+              print(error.read().decode("utf-8", "replace"))
+              raise
+          PY
