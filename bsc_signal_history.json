@@ -882,5 +882,12 @@
     "alert_at": "2026-12-13T05:24:24.855182+00:00",
     "name": "Builder Inu",
     "symbol": "BI"
+  },
+  "0x1078e285e76779e4c30a5edc1b386ae495877777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-13T06:25:05.979914+00:00",
+    "name": "菜猫猫",
+    "symbol": "菜猫猫"
   }
 }
