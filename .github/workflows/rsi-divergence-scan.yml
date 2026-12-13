@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       chat_id:
-        description: "Telegram chat ID"
+        description: "Telegram komutundan gelen Chat ID"
         required: false
         type: string
         default: ""
@@ -30,6 +30,10 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+
+      - name: Eski RSI raporunu temizle
+        run: |
+          rm -f reports/rsi_divergence_latest.txt
 
       - name: RSI taramasini calistir
         run: python rsi_divergence_scanner.py
@@ -62,76 +66,167 @@ jobs:
           fi
 
       - name: Guncel RSI raporunu Telegram'a gonder
-        if: ${{ inputs.chat_id != '' }}
+        if: ${{ success() && inputs.chat_id != '' }}
         env:
-          CHAT_ID: ${{ inputs.chat_id }}
-          CALLBACK_SECRET: ${{ secrets.RSI_CALLBACK_SECRET }}
-          CALLBACK_URL: https://coin-sinyal-bot.kbaki6107.workers.dev/rsi-callback
-          REPORT_PATH: reports/rsi_divergence_latest.txt
-          RUN_ID: ${{ github.run_id }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           python - <<'PY'
           import json
           import os
+          import time
           import urllib.request
+          import urllib.error
 
-          with open(os.environ["REPORT_PATH"], "r", encoding="utf-8") as f:
-              report = f.read()
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          chat_id = os.environ.get("CHAT_ID", "").strip()
 
-          if not report.strip():
-              raise RuntimeError("RSI raporu bos.")
+          if not token:
+              raise RuntimeError("TELEGRAM_BOT_TOKEN eksik.")
 
-          payload = {
-              "chat_id": os.environ["CHAT_ID"],
-              "status": "success",
-              "report": report,
-              "run_id": os.environ["RUN_ID"]
-          }
+          if not chat_id:
+              raise RuntimeError("TELEGRAM_CHAT_ID eksik.")
 
-          request = urllib.request.Request(
-              os.environ["CALLBACK_URL"],
-              data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-              headers={
-                  "Content-Type": "application/json",
-                  "X-RSI-CALLBACK-SECRET": os.environ["CALLBACK_SECRET"]
-              },
-              method="POST"
+          with open(
+              "reports/rsi_divergence_latest.txt",
+              "r",
+              encoding="utf-8-sig"
+          ) as f:
+              report = f.read().strip()
+
+          if not report:
+              raise RuntimeError("Yeni RSI raporu bos.")
+
+          message = (
+              "COIN SINYAL - GUNCEL RSI TARAMA RAPORU\n\n"
+              + report
           )
 
-          with urllib.request.urlopen(request, timeout=30) as response:
-              print("Telegram rapor iletimi:", response.status)
-              print(response.read().decode("utf-8", "replace"))
+          def send_message(part):
+              url = (
+                  "https://api.telegram.org/bot"
+                  + token
+                  + "/sendMessage"
+              )
+
+              payload = {
+                  "chat_id": chat_id,
+                  "text": part,
+                  "disable_web_page_preview": True
+              }
+
+              request = urllib.request.Request(
+                  url,
+                  data=json.dumps(
+                      payload,
+                      ensure_ascii=False
+                  ).encode("utf-8"),
+                  headers={
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              try:
+                  with urllib.request.urlopen(
+                      request,
+                      timeout=30
+                  ) as response:
+                      result = json.loads(
+                          response.read().decode("utf-8")
+                      )
+
+              except urllib.error.HTTPError as error:
+                  detail = error.read().decode(
+                      "utf-8",
+                      "replace"
+                  )
+                  raise RuntimeError(
+                      f"Telegram HTTP {error.code}: {detail}"
+                  ) from None
+
+              if not result.get("ok"):
+                  raise RuntimeError(
+                      "Telegram API: " + str(result)
+                  )
+
+              print("Telegram mesaj parcasi basariyla gonderildi.")
+
+          parts = []
+
+          while len(message) > 3800:
+              cut = message.rfind("\n", 0, 3800)
+
+              if cut < 1900:
+                  cut = 3800
+
+              parts.append(message[:cut])
+              message = message[cut:].lstrip()
+
+          if message:
+              parts.append(message)
+
+          for index, part in enumerate(parts):
+              send_message(part)
+
+              if index < len(parts) - 1:
+                  time.sleep(1)
+
+          print("GUNCEL RSI RAPORU TELEGRAMA GONDERILDI.")
+          print("Mesaj parcasi:", len(parts))
           PY
 
       - name: Tarama hatasini Telegram'a bildir
         if: ${{ failure() && inputs.chat_id != '' }}
         env:
-          CHAT_ID: ${{ inputs.chat_id }}
-          CALLBACK_SECRET: ${{ secrets.RSI_CALLBACK_SECRET }}
-          CALLBACK_URL: https://coin-sinyal-bot.kbaki6107.workers.dev/rsi-callback
-          RUN_ID: ${{ github.run_id }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           python - <<'PY'
           import json
           import os
           import urllib.request
+          import urllib.error
+
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          chat_id = os.environ.get("CHAT_ID", "").strip()
+
+          if not token or not chat_id:
+              raise RuntimeError("Telegram ayarlari eksik.")
 
           payload = {
-              "chat_id": os.environ["CHAT_ID"],
-              "status": "failed",
-              "run_id": os.environ["RUN_ID"]
+              "chat_id": chat_id,
+              "text": (
+                  "RSI TARAMASI BASARISIZ OLDU.\n\n"
+                  "Eski rapor gonderilmedi.\n"
+                  "GitHub Actions calistirmasini kontrol edin."
+              )
           }
 
           request = urllib.request.Request(
-              os.environ["CALLBACK_URL"],
+              "https://api.telegram.org/bot"
+              + token
+              + "/sendMessage",
               data=json.dumps(payload).encode("utf-8"),
               headers={
-                  "Content-Type": "application/json",
-                  "X-RSI-CALLBACK-SECRET": os.environ["CALLBACK_SECRET"]
+                  "Content-Type": "application/json"
               },
               method="POST"
           )
 
-          with urllib.request.urlopen(request, timeout=30) as response:
-              print("Hata bildirimi:", response.status)
+          try:
+              with urllib.request.urlopen(
+                  request,
+                  timeout=30
+              ) as response:
+                  print(response.read().decode("utf-8"))
+
+          except urllib.error.HTTPError as error:
+              detail = error.read().decode(
+                  "utf-8",
+                  "replace"
+              )
+              raise RuntimeError(
+                  f"Telegram hata bildirimi HTTP {error.code}: {detail}"
+              ) from None
           PY
