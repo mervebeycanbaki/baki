@@ -931,5 +931,19 @@
     "alert_at": "2026-12-13T21:25:09.843971+00:00",
     "name": "🍕BSCChain",
     "symbol": "🍕BSCC"
+  },
+  "0x1168c69d4c7e961af6d22c63205088c02323c0be": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-13T22:25:07.674158+00:00",
+    "name": "BNBENCH",
+    "symbol": "BNBENCH"
+  },
+  "0x90be0cc4d8d475eaa759024b88945f03a3ab7b8e": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-13T22:25:09.113799+00:00",
+    "name": "机器人属猪",
+    "symbol": "机器人属"
   }
 }
