@@ -917,5 +917,19 @@
     "alert_at": "2026-12-13T18:25:02.852653+00:00",
     "name": "Post-Quantum Sheep",
     "symbol": "PQS"
+  },
+  "0x006cd01217920da3c00b1a96fd6037bd44647777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-13T21:25:08.525698+00:00",
+    "name": "我羊你啊 羊four you",
+    "symbol": "我羊你啊"
+  },
+  "0x3fbc4e6af40e1df5d8b52c867a94fcedfa7d98a3": {
+    "alert_score": 58,
+    "score_version": 5,
+    "alert_at": "2026-12-13T21:25:09.843971+00:00",
+    "name": "🍕BSCChain",
+    "symbol": "🍕BSCC"
   }
 }
