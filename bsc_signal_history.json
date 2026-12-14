@@ -994,5 +994,12 @@
     "alert_at": "2026-12-14T18:25:07.193283+00:00",
     "name": "SamuraiDAO",
     "symbol": "SAM"
+  },
+  "0x0e72a962b90654708c6b196e22007b400641ed3b": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-14T19:25:10.611839+00:00",
+    "name": "聚宝盆神",
+    "symbol": "聚宝盆神"
   }
 }
