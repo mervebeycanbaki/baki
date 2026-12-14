@@ -959,5 +959,12 @@
     "alert_at": "2026-12-14T02:00:38.686833+00:00",
     "name": "翔",
     "symbol": "翔"
+  },
+  "0xd418d6acb9c1a7a5e44426224e62c0f900697777": {
+    "alert_score": 55,
+    "score_version": 5,
+    "alert_at": "2026-12-14T03:25:11.107090+00:00",
+    "name": "Welcome to the Unknown",
+    "symbol": "Unknown"
   }
 }
