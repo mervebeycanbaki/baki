@@ -952,5 +952,12 @@
     "alert_at": "2026-12-14T00:25:06.634456+00:00",
     "name": "Caiman",
     "symbol": "カイマ"
+  },
+  "0x044a4897b8ad0f8d3ee2b1cda1e29e0b6cea7777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-14T02:00:38.686833+00:00",
+    "name": "翔",
+    "symbol": "翔"
   }
 }
