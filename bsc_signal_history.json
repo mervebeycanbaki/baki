@@ -980,5 +980,12 @@
     "alert_at": "2026-12-14T11:25:08.263447+00:00",
     "name": "💵GoldChain",
     "symbol": "💵GOLD"
+  },
+  "0xbeccddb15618197879d0fe4979dddd71d4c97777": {
+    "alert_score": 69,
+    "score_version": 5,
+    "alert_at": "2026-12-14T17:25:04.032718+00:00",
+    "name": "Vibed",
+    "symbol": "Vibed"
   }
 }
