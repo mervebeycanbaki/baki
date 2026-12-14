@@ -973,5 +973,12 @@
     "alert_at": "2026-12-14T08:24:27.048497+00:00",
     "name": "Nihao panda",
     "symbol": "你好"
+  },
+  "0x3d242af4716f509c568e04c7018337856501c88e": {
+    "alert_score": 66,
+    "score_version": 5,
+    "alert_at": "2026-12-14T11:25:08.263447+00:00",
+    "name": "💵GoldChain",
+    "symbol": "💵GOLD"
   }
 }
