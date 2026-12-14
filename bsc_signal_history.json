@@ -987,5 +987,12 @@
     "alert_at": "2026-12-14T17:25:04.032718+00:00",
     "name": "Vibed",
     "symbol": "Vibed"
+  },
+  "0x64cbed22ed6fbaf22a902eb01ed72b7efc485367": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-14T18:25:07.193283+00:00",
+    "name": "SamuraiDAO",
+    "symbol": "SAM"
   }
 }
