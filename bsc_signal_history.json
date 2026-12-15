@@ -1015,5 +1015,19 @@
     "alert_at": "2026-12-15T09:25:07.424482+00:00",
     "name": "羊高",
     "symbol": "羊羔子"
+  },
+  "0xc50a8e1df95f3c0ce435af28dbff8d148ad3534d": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-15T10:25:03.441963+00:00",
+    "name": "🦅老虎",
+    "symbol": "🦅老虎"
+  },
+  "0xf565d38f8234242383419ea26a9ef5e66e6a7777": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-15T10:25:04.885345+00:00",
+    "name": "羊羔子",
+    "symbol": "羊高"
   }
 }
