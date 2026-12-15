@@ -1043,5 +1043,19 @@
     "alert_at": "2026-12-15T18:25:04.134282+00:00",
     "name": "パンチ",
     "symbol": "Punch"
+  },
+  "0x7a356aacd67f833d359f627ed373f8ce97127777": {
+    "alert_score": 56,
+    "score_version": 5,
+    "alert_at": "2026-12-15T20:25:03.650412+00:00",
+    "name": "Soyjak",
+    "symbol": "Soyjak"
+  },
+  "0x23d4d44ece27241586944e8f3589e80e2c967777": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-15T20:25:05.021893+00:00",
+    "name": "Froge",
+    "symbol": "FROGE"
   }
 }
