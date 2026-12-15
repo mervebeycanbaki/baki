@@ -1036,5 +1036,12 @@
     "alert_at": "2026-12-15T14:25:03.804617+00:00",
     "name": "Consortium Cult",
     "symbol": "CC"
+  },
+  "0x39c7ae77cc3e1afdb9ae7b29ce3169e80fcbf8a9": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-15T18:25:04.134282+00:00",
+    "name": "パンチ",
+    "symbol": "Punch"
   }
 }
