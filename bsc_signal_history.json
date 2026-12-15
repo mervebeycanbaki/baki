@@ -1057,5 +1057,12 @@
     "alert_at": "2026-12-15T20:25:05.021893+00:00",
     "name": "Froge",
     "symbol": "FROGE"
+  },
+  "0x3be49ec04b7b872590070063bf5283d0b62e7777": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-15T23:25:09.257832+00:00",
+    "name": "币安不打烊",
+    "symbol": "币安不"
   }
 }
