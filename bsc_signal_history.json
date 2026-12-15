@@ -1029,5 +1029,12 @@
     "alert_at": "2026-12-15T10:25:04.885345+00:00",
     "name": "羊羔子",
     "symbol": "羊高"
+  },
+  "0xab09770f1b6820935a337cd37c91e23a11fd1e29": {
+    "alert_score": 61,
+    "score_version": 5,
+    "alert_at": "2026-12-15T14:25:03.804617+00:00",
+    "name": "Consortium Cult",
+    "symbol": "CC"
   }
 }
