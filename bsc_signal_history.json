@@ -1092,5 +1092,12 @@
     "alert_at": "2026-12-16T03:25:04.803342+00:00",
     "name": "⚡GoldCoin",
     "symbol": "⚡GOL"
+  },
+  "0xb170a016a14402495b4fbce5e910397cad99f83d": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-16T05:25:07.583567+00:00",
+    "name": "王链",
+    "symbol": "王链"
   }
 }
