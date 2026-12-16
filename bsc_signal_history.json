@@ -1113,5 +1113,12 @@
     "alert_at": "2026-12-16T10:24:55.066276+00:00",
     "name": "GALAXYCOIN",
     "symbol": "GALAXYCOIN"
+  },
+  "0xe5a8c459583904716d58959f680b3505e38a5cb1": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-16T11:25:04.244966+00:00",
+    "name": "ShibaMars",
+    "symbol": "SHI"
   }
 }
