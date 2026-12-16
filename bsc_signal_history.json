@@ -1134,5 +1134,12 @@
     "alert_at": "2026-12-16T15:25:09.132345+00:00",
     "name": "狗狗太岁",
     "symbol": "狗狗太岁"
+  },
+  "0x065772540f7b389e6c005da509497df4cad2fe05": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-16T17:25:02.365473+00:00",
+    "name": "🐷Satoshi Shiba",
+    "symbol": "🐷SS"
   }
 }
