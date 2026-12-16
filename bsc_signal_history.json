@@ -1141,5 +1141,19 @@
     "alert_at": "2026-12-16T17:25:02.365473+00:00",
     "name": "🐷Satoshi Shiba",
     "symbol": "🐷SS"
+  },
+  "0xa745db7bb834e22f9b8cf8a44737ce8c43f37777": {
+    "alert_score": 67,
+    "score_version": 5,
+    "alert_at": "2026-12-16T20:25:06.579957+00:00",
+    "name": "GALAXYCOIN",
+    "symbol": "GALAXYCOIN"
+  },
+  "0x207d3152bd7f40db966b86ea5e77bfb071453038": {
+    "alert_score": 63,
+    "score_version": 5,
+    "alert_at": "2026-12-16T20:25:07.915757+00:00",
+    "name": "BabycareSwap Max👑",
+    "symbol": "BM👑"
   }
 }
