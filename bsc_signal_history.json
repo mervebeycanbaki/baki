@@ -1071,5 +1071,19 @@
     "alert_at": "2026-12-16T01:25:05.121282+00:00",
     "name": "老板币",
     "symbol": "老板币"
+  },
+  "0xe68e10f3a1a58017c719523f29de6b8f0a877777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-16T02:25:06.523224+00:00",
+    "name": "GALAXYCOIN",
+    "symbol": "GALAXYCOIN"
+  },
+  "0xea072e4b352a4c81873b4f495526771bf266f31c": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-16T02:25:07.919659+00:00",
+    "name": "Gold",
+    "symbol": "GOL"
   }
 }
