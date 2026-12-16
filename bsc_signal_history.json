@@ -1155,5 +1155,12 @@
     "alert_at": "2026-12-16T20:25:07.915757+00:00",
     "name": "BabycareSwap Max👑",
     "symbol": "BM👑"
+  },
+  "0x0bd30fd5c816ed12a85eb2f92db25c85ec675019": {
+    "alert_score": 65,
+    "score_version": 5,
+    "alert_at": "2026-12-16T21:25:09.242070+00:00",
+    "name": "🍜Star Classic",
+    "symbol": "🍜STAR"
   }
 }
