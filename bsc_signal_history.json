@@ -1120,5 +1120,12 @@
     "alert_at": "2026-12-16T11:25:04.244966+00:00",
     "name": "ShibaMars",
     "symbol": "SHI"
+  },
+  "0xb28c6705c436c47c4b807ec6e3f0e387ec2f4537": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-16T12:25:06.673066+00:00",
+    "name": "DogWifJob",
+    "symbol": "JOB"
   }
 }
