@@ -1085,5 +1085,12 @@
     "alert_at": "2026-12-16T02:25:07.919659+00:00",
     "name": "Gold",
     "symbol": "GOL"
+  },
+  "0xd94e2420c27c3d9492300ade7c51bd923b26b154": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-16T03:25:04.803342+00:00",
+    "name": "⚡GoldCoin",
+    "symbol": "⚡GOL"
   }
 }
