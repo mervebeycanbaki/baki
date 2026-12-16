@@ -1127,5 +1127,12 @@
     "alert_at": "2026-12-16T12:25:06.673066+00:00",
     "name": "DogWifJob",
     "symbol": "JOB"
+  },
+  "0x4dc00e15a3791dd899183e067eb6ad8e2fc93004": {
+    "alert_score": 61,
+    "score_version": 5,
+    "alert_at": "2026-12-16T15:25:09.132345+00:00",
+    "name": "狗狗太岁",
+    "symbol": "狗狗太岁"
   }
 }
