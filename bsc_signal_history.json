@@ -1106,5 +1106,12 @@
     "alert_at": "2026-12-16T09:25:09.223692+00:00",
     "name": "Froge",
     "symbol": "FROGE"
+  },
+  "0xb396207310de7d7f60e56ef6fd1bb80668df9999": {
+    "alert_score": 58,
+    "score_version": 5,
+    "alert_at": "2026-12-16T10:24:55.066276+00:00",
+    "name": "GALAXYCOIN",
+    "symbol": "GALAXYCOIN"
   }
 }
