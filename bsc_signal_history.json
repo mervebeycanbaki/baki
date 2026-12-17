@@ -1197,5 +1197,12 @@
     "alert_at": "2026-12-17T16:24:47.818059+00:00",
     "name": "GalaxySafe",
     "symbol": "GALA"
+  },
+  "0x30d2d313e66ba263fb8028276185c5e5a9e47777": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-17T17:25:11.256729+00:00",
+    "name": "TWINKLE TWINKLE",
+    "symbol": "星星人"
   }
 }
