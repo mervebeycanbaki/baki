@@ -1218,5 +1218,12 @@
     "alert_at": "2026-12-17T19:25:09.879951+00:00",
     "name": "月亮币",
     "symbol": "月亮币"
+  },
+  "0xa7bd3ab4b3d41ef0c540aac502efe37a457605df": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-17T20:25:26.648446+00:00",
+    "name": "Super Max",
+    "symbol": "SUPE"
   }
 }
