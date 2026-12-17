@@ -1176,5 +1176,12 @@
     "alert_at": "2026-12-17T03:25:05.293216+00:00",
     "name": "蛤蟆猫:我叫老虎是一只",
     "symbol": "PEPEOW"
+  },
+  "0x04f5f0695fa3ed9b10278926d3716c038a9ae905": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-17T12:25:06.439098+00:00",
+    "name": "Gang❤️",
+    "symbol": "GANG❤️"
   }
 }
