@@ -1183,5 +1183,12 @@
     "alert_at": "2026-12-17T12:25:06.439098+00:00",
     "name": "Gang❤️",
     "symbol": "GANG❤️"
+  },
+  "0x9f040c55f3d40afd9cbb6662eb5947d128e3c5a7": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-17T13:23:03.334621+00:00",
+    "name": "BullKing",
+    "symbol": "BUL"
   }
 }
