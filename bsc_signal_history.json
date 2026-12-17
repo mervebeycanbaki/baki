@@ -1225,5 +1225,12 @@
     "alert_at": "2026-12-17T20:25:26.648446+00:00",
     "name": "Super Max",
     "symbol": "SUPE"
+  },
+  "0xc6a401336b38319844e445eed27e763060c37777": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-17T21:25:11.541546+00:00",
+    "name": "善绵绵",
+    "symbol": "善绵绵"
   }
 }
