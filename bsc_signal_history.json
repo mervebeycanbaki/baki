@@ -1211,5 +1211,12 @@
     "alert_at": "2026-12-17T18:24:39.897915+00:00",
     "name": "Haha Money Printer Go Brrrrr",
     "symbol": "BRRRRR"
+  },
+  "0x142ad11ce018fad827d977b3ca79f7091a4f51cf": {
+    "alert_score": 64,
+    "score_version": 5,
+    "alert_at": "2026-12-17T19:25:09.879951+00:00",
+    "name": "月亮币",
+    "symbol": "月亮币"
   }
 }
