@@ -1246,5 +1246,12 @@
     "alert_at": "2026-12-17T22:25:07.128691+00:00",
     "name": "Bank Binance 2.0",
     "symbol": "BANK"
+  },
+  "0xf83660e4561d9764176efab7128164cdc42c89a8": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-17T23:25:05.714533+00:00",
+    "name": "🚀MuskMeta",
+    "symbol": "🚀MUSK"
   }
 }
