@@ -1190,5 +1190,12 @@
     "alert_at": "2026-12-17T13:23:03.334621+00:00",
     "name": "BullKing",
     "symbol": "BUL"
+  },
+  "0x577dcb765fa6b3fe8d451d032d293be0bd6a1342": {
+    "alert_score": 62,
+    "score_version": 5,
+    "alert_at": "2026-12-17T16:24:47.818059+00:00",
+    "name": "GalaxySafe",
+    "symbol": "GALA"
   }
 }
