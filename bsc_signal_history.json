@@ -1309,5 +1309,12 @@
     "alert_at": "2026-12-18T09:25:08.297618+00:00",
     "name": "🐶PandaSafe",
     "symbol": "🐶PAN"
+  },
+  "0x9736b314e9a78ed8d0cdeb4fd7061110e16901a4": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-18T10:25:07.209735+00:00",
+    "name": "DogDAO",
+    "symbol": "DOGD"
   }
 }
