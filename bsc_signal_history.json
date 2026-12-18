@@ -1323,5 +1323,12 @@
     "alert_at": "2026-12-18T14:25:04.112254+00:00",
     "name": "PopcatChain💥",
     "symbol": "POP💥"
+  },
+  "0x4a01d5c0c96aa380780555b857c6af27ff867777": {
+    "alert_score": 56,
+    "score_version": 5,
+    "alert_at": "2026-12-18T15:25:07.212373+00:00",
+    "name": "Pampukhcoin",
+    "symbol": "Pampukh"
   }
 }
