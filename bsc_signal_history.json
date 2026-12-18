@@ -1281,5 +1281,12 @@
     "alert_at": "2026-12-18T04:25:06.871593+00:00",
     "name": "Pop Mart International Group Ltd",
     "symbol": "POPMARTB"
+  },
+  "0x4ecbe55ebc93438a1deb121919c92273b7ff6a12": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-18T06:24:56.462457+00:00",
+    "name": "旺财币",
+    "symbol": "旺财币"
   }
 }
