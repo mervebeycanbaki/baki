@@ -1316,5 +1316,12 @@
     "alert_at": "2026-12-18T10:25:07.209735+00:00",
     "name": "DogDAO",
     "symbol": "DOGD"
+  },
+  "0xdf2c1d398c16661fd09d37104c76d200338e37d8": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-18T14:25:04.112254+00:00",
+    "name": "PopcatChain💥",
+    "symbol": "POP💥"
   }
 }
