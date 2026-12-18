@@ -1288,5 +1288,19 @@
     "alert_at": "2026-12-18T06:24:56.462457+00:00",
     "name": "旺财币",
     "symbol": "旺财币"
+  },
+  "0x0844824e9feecad0ac390862481555d8841263bf": {
+    "alert_score": 65,
+    "score_version": 5,
+    "alert_at": "2026-12-18T08:25:07.200520+00:00",
+    "name": "ClubShield Max",
+    "symbol": "CLUB"
+  },
+  "0xc47eb02de9effc7fff042b9a2141506dc9bcccf7": {
+    "alert_score": 61,
+    "score_version": 5,
+    "alert_at": "2026-12-18T08:25:08.619429+00:00",
+    "name": "Binance BSCPAD",
+    "symbol": "BB"
   }
 }
