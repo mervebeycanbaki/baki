@@ -1330,5 +1330,12 @@
     "alert_at": "2026-12-18T15:25:07.212373+00:00",
     "name": "Pampukhcoin",
     "symbol": "Pampukh"
+  },
+  "0xf3193baa24ab2e9529947143f2cb868b68508d22": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-18T16:24:39.148117+00:00",
+    "name": "🐲聚宝盆币",
+    "symbol": "🐲聚宝盆币"
   }
 }
