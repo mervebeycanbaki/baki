@@ -1253,5 +1253,12 @@
     "alert_at": "2026-12-17T23:25:05.714533+00:00",
     "name": "🚀MuskMeta",
     "symbol": "🚀MUSK"
+  },
+  "0xb3c8e977e7f639a01a4e8645159eeff0f2407777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-18T00:25:28.211720+00:00",
+    "name": "星星人",
+    "symbol": "善绵绵"
   }
 }
