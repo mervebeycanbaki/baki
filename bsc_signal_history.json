@@ -1344,5 +1344,12 @@
     "alert_at": "2026-12-18T17:24:47.382066+00:00",
     "name": "🐯GangQueen",
     "symbol": "🐯GAN"
+  },
+  "0x8b15e9d4861921ca149b48b4427b29ad52bd7777": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-18T19:24:55.464585+00:00",
+    "name": "豆豆",
+    "symbol": "豆豆"
   }
 }
