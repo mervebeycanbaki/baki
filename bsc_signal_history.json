@@ -1365,5 +1365,12 @@
     "alert_at": "2026-12-18T21:25:32.209550+00:00",
     "name": "羊年暴富",
     "symbol": "富羊羊"
+  },
+  "0x3206e3fb5de5563c27120813c5092cf949ef8292": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-18T23:25:02.817704+00:00",
+    "name": "CapybaraChain",
+    "symbol": "CAP"
   }
 }
