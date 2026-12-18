@@ -1351,5 +1351,19 @@
     "alert_at": "2026-12-18T19:24:55.464585+00:00",
     "name": "豆豆",
     "symbol": "豆豆"
+  },
+  "0x551d47eec26a44249f0bbf5f2a942622129b7777": {
+    "alert_score": 67,
+    "score_version": 5,
+    "alert_at": "2026-12-18T21:25:30.664279+00:00",
+    "name": "币安不打羊",
+    "symbol": "币安不打羊"
+  },
+  "0x196181b9cd9242eaed2bf48aecd5f5cb42d27777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-18T21:25:32.209550+00:00",
+    "name": "羊年暴富",
+    "symbol": "富羊羊"
   }
 }
