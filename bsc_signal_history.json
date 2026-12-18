@@ -1337,5 +1337,12 @@
     "alert_at": "2026-12-18T16:24:39.148117+00:00",
     "name": "🐲聚宝盆币",
     "symbol": "🐲聚宝盆币"
+  },
+  "0x3c5aa39ab60a857862b000f0e0e5269e53faafe1": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-18T17:24:47.382066+00:00",
+    "name": "🐯GangQueen",
+    "symbol": "🐯GAN"
   }
 }
