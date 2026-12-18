@@ -1302,5 +1302,12 @@
     "alert_at": "2026-12-18T08:25:08.619429+00:00",
     "name": "Binance BSCPAD",
     "symbol": "BB"
+  },
+  "0x55cd6fd9c755e9f83e80f6e65c0c195f93d4c5a9": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-18T09:25:08.297618+00:00",
+    "name": "🐶PandaSafe",
+    "symbol": "🐶PAN"
   }
 }
