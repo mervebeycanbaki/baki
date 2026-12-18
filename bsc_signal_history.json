@@ -1274,5 +1274,12 @@
     "alert_at": "2026-12-18T03:25:03.669726+00:00",
     "name": "锦鲤",
     "symbol": "锦鲤"
+  },
+  "0x8a01da0a917d6478fe45779d31f512f304e38129": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-18T04:25:06.871593+00:00",
+    "name": "Pop Mart International Group Ltd",
+    "symbol": "POPMARTB"
   }
 }
