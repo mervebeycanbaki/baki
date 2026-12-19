@@ -1386,5 +1386,19 @@
     "alert_at": "2026-12-19T05:25:08.664104+00:00",
     "name": "Capybaracoin",
     "symbol": "Capybara"
+  },
+  "0xb22ca155d2fa0616086dc71c7e775493ea605a49": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-19T08:25:04.488382+00:00",
+    "name": "BearCash X",
+    "symbol": "BEAR"
+  },
+  "0xe53dd2cd305e1200fcea526171f9da7a6a607777": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-19T08:25:05.879811+00:00",
+    "name": "Smoke Token",
+    "symbol": "SMOKE"
   }
 }
