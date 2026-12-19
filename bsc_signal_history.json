@@ -1379,5 +1379,12 @@
     "alert_at": "2026-12-19T01:25:11.306743+00:00",
     "name": "🐷Bank",
     "symbol": "🐷BANK"
+  },
+  "0xfdf779652c112d769c75d5767c6c9ef4790e7777": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-19T05:25:08.664104+00:00",
+    "name": "Capybaracoin",
+    "symbol": "Capybara"
   }
 }
