@@ -1400,5 +1400,12 @@
     "alert_at": "2026-12-19T08:25:05.879811+00:00",
     "name": "Smoke Token",
     "symbol": "SMOKE"
+  },
+  "0x8aec893cb383ae751f247c3fb3633aa5a1197777": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-19T09:25:06.675098+00:00",
+    "name": "Goat Anonymous",
+    "symbol": "ANON"
   }
 }
