@@ -1407,5 +1407,12 @@
     "alert_at": "2026-12-19T09:25:06.675098+00:00",
     "name": "Goat Anonymous",
     "symbol": "ANON"
+  },
+  "0xd56e281730313211bc322192e9438ebc05827777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-19T11:24:56.132313+00:00",
+    "name": "匿名山羊",
+    "symbol": "ZGOAT"
   }
 }
