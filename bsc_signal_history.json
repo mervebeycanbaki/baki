@@ -1372,5 +1372,12 @@
     "alert_at": "2026-12-18T23:25:02.817704+00:00",
     "name": "CapybaraChain",
     "symbol": "CAP"
+  },
+  "0xcc9d6263842e8f31264364f4e6e96976f8da463f": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-19T01:25:11.306743+00:00",
+    "name": "🐷Bank",
+    "symbol": "🐷BANK"
   }
 }
