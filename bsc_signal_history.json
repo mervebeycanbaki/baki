@@ -1421,5 +1421,12 @@
     "alert_at": "2026-12-19T17:44:34.554538+00:00",
     "name": "🦅Bot Space Max",
     "symbol": "🦅BOT"
+  },
+  "0x4c2f1f251c5ee4c4f69fa9e340da8c97100dbeef": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-19T21:25:07.845460+00:00",
+    "name": "🦅PopcatFi",
+    "symbol": "🦅POP"
   }
 }
