@@ -1414,5 +1414,12 @@
     "alert_at": "2026-12-19T11:24:56.132313+00:00",
     "name": "匿名山羊",
     "symbol": "ZGOAT"
+  },
+  "0x7eb9d101e9e2e6418e2a651fe479da59f2ee2a69": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-19T17:44:34.554538+00:00",
+    "name": "🦅Bot Space Max",
+    "symbol": "🦅BOT"
   }
 }
