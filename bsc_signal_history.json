@@ -1428,5 +1428,12 @@
     "alert_at": "2026-12-19T21:25:07.845460+00:00",
     "name": "🦅PopcatFi",
     "symbol": "🦅POP"
+  },
+  "0x5c43b9951db4669a7aad4113bac7028fd98de22e": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-19T22:25:02.753796+00:00",
+    "name": "🪙巨蟹座链",
+    "symbol": "🪙巨蟹座链"
   }
 }
