@@ -1470,5 +1470,19 @@
     "alert_at": "2026-12-20T06:33:05.664154+00:00",
     "name": "Pirate💰",
     "symbol": "PIR💰"
+  },
+  "0xd240cc6afa9409ddbb700c8f2834473977eb6666": {
+    "alert_score": 70,
+    "score_version": 5,
+    "alert_at": "2026-12-20T12:25:02.244219+00:00",
+    "name": "祥绵绵",
+    "symbol": "祥绵绵"
+  },
+  "0xc3f0ea6eb60ff918ee9d71d2a9e2ecc89bd47777": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-20T12:25:03.645568+00:00",
+    "name": "Elon Musk 1000",
+    "symbol": "MUSK1000"
   }
 }
