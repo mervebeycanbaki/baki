@@ -1463,5 +1463,12 @@
     "alert_at": "2026-12-20T03:24:56.517061+00:00",
     "name": "Dog Bear🏆",
     "symbol": "DOG🏆"
+  },
+  "0x2b5739e7a7dedf5aa48ec610f075913ae2f90e8d": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-20T06:33:05.664154+00:00",
+    "name": "Pirate💰",
+    "symbol": "PIR💰"
   }
 }
