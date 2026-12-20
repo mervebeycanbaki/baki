@@ -1,113 +1,113 @@
 CMC HACIM TARAMA RAPORU
-Veri tarihi (UTC): 2026-12-18
-Taranan coin: 998
-Yeterli gecmisi olmayan / degerlendirilemeyen coin: 101
-Degerlendirilen coin: 897
-Sinyal: 146
+Veri tarihi (UTC): 2026-12-19
+Taranan coin: 1000
+Yeterli gecmisi olmayan / degerlendirilemeyen coin: 105
+Degerlendirilen coin: 895
+Sinyal: 114
 
 Kural: Son 24 saatlik hacim, mevcut 30/90/180/365 gunluk ortalamalarin en az 3'unden buyuk olmali.
 730 gunluk ortalama: Yeterli veri birikene kadar devre disi.
 Not: Hacim verisi UTC gununun ilk aninda olculen 24 saatlik kayan hacimdir; mumun gunluk hacmi degildir.
 
 SINYAL LISTESI
-HUNT | Hunt Town | Sinyal: 4/4 | Son hacim: $16,597,151 | En yuksek oran: 50.33x
-NOT | Notcoin | Sinyal: 4/4 | Son hacim: $118,857,668 | En yuksek oran: 41.89x
-FRAX | Frax (prev. FXS) | Sinyal: 4/4 | Son hacim: $19,552,705 | En yuksek oran: 31.46x
-GNO | Gnosis | Sinyal: 4/4 | Son hacim: $20,529,729 | En yuksek oran: 24.13x
-RALLY | Rally | Sinyal: 4/4 | Son hacim: $2,374,390 | En yuksek oran: 12.34x
-MVL | MVL | Sinyal: 4/4 | Son hacim: $1,362,129 | En yuksek oran: 10.46x
-JELLYJELLY | Jelly-My-Jelly | Sinyal: 4/4 | Son hacim: $23,178,563 | En yuksek oran: 7.23x
-POWR | Powerledger | Sinyal: 4/4 | Son hacim: $6,211,143 | En yuksek oran: 6.99x
-POWER | Power Protocol | Sinyal: 4/4 | Son hacim: $51,522,511 | En yuksek oran: 6.91x
-KGST | KGST | Sinyal: 4/4 | Son hacim: $3,473,375 | En yuksek oran: 6.55x
-INIT | Initia | Sinyal: 4/4 | Son hacim: $85,265,388 | En yuksek oran: 5.91x
-LUSD | Liquity USD | Sinyal: 4/4 | Son hacim: $162,824 | En yuksek oran: 5.55x
-EGLD | MultiversX | Sinyal: 4/4 | Son hacim: $52,467,830 | En yuksek oran: 5.15x
-MEY | Mey Network | Sinyal: 4/4 | Son hacim: $3,526,289 | En yuksek oran: 4.67x
-GOOGLon | Alphabet Class A Tokenized Stock (Ondo) | Sinyal: 4/4 | Son hacim: $26,449,207 | En yuksek oran: 4.08x
-USDCV | USD CoinVertible | Sinyal: 4/4 | Son hacim: $152,230,271 | En yuksek oran: 3.99x
-DESU | Dexsport | Sinyal: 4/4 | Son hacim: $66,671 | En yuksek oran: 3.45x
-DOGS | DOGS | Sinyal: 4/4 | Son hacim: $10,213,649 | En yuksek oran: 3.43x
-HEZ | Hermez Network | Sinyal: 4/4 | Son hacim: $53,954 | En yuksek oran: 3.35x
-USDV | Verified USD | Sinyal: 4/4 | Son hacim: $25 | En yuksek oran: 3.33x
-FLUID | Fluid | Sinyal: 4/4 | Son hacim: $5,598,359 | En yuksek oran: 3.12x
-0G | 0G | Sinyal: 4/4 | Son hacim: $87,243,239 | En yuksek oran: 3.02x
-EPS | Ellipsis | Sinyal: 4/4 | Son hacim: $12 | En yuksek oran: 2.93x
-NOW | ChangeNOW Token | Sinyal: 4/4 | Son hacim: $10,844 | En yuksek oran: 2.91x
-NVDAX | NVIDIA tokenized stock (xStock) | Sinyal: 4/4 | Son hacim: $55,590,014 | En yuksek oran: 2.86x
-SAPIEN | Sapien | Sinyal: 4/4 | Son hacim: $11,853,838 | En yuksek oran: 2.79x
-FRXUSD | Frax USD | Sinyal: 4/4 | Son hacim: $7,367,483 | En yuksek oran: 2.72x
-BERA | Berachain | Sinyal: 4/4 | Son hacim: $83,756,172 | En yuksek oran: 2.70x
-USDAI | USDai | Sinyal: 4/4 | Son hacim: $3,082,739 | En yuksek oran: 2.66x
-TEL | Telcoin | Sinyal: 4/4 | Son hacim: $3,603,103 | En yuksek oran: 2.65x
-RLUSD | Ripple USD | Sinyal: 4/4 | Son hacim: $527,151,097 | En yuksek oran: 2.59x
-ARK | Ark | Sinyal: 4/4 | Son hacim: $13,052,647 | En yuksek oran: 2.48x
-IDOL | MEET48 | Sinyal: 4/4 | Son hacim: $21,353,289 | En yuksek oran: 2.46x
-IO | io.net | Sinyal: 4/4 | Son hacim: $82,773,882 | En yuksek oran: 2.40x
-TORN | Tornado Cash | Sinyal: 4/4 | Son hacim: $129,163 | En yuksek oran: 2.38x
-TRUST | Intuition | Sinyal: 4/4 | Son hacim: $9,452,331 | En yuksek oran: 2.37x
-NMR | Numeraire | Sinyal: 4/4 | Son hacim: $27,478,572 | En yuksek oran: 2.32x
-DEOD | Decentrawood | Sinyal: 4/4 | Son hacim: $1,413,880 | En yuksek oran: 2.23x
-ARKM | Arkham | Sinyal: 4/4 | Son hacim: $113,260,880 | En yuksek oran: 2.22x
-TAIKO | Taiko | Sinyal: 4/4 | Son hacim: $10,473,736 | En yuksek oran: 2.18x
-SOFIon | SoFi Technologies Tokenized Stock (Ondo) | Sinyal: 4/4 | Son hacim: $1,163,675 | En yuksek oran: 2.15x
-ELA | Elastos | Sinyal: 4/4 | Son hacim: $501,698 | En yuksek oran: 2.15x
-IMX | Immutable | Sinyal: 4/4 | Son hacim: $25,739,825 | En yuksek oran: 2.07x
-EURC | EURC | Sinyal: 4/4 | Son hacim: $92,585,404 | En yuksek oran: 2.02x
-NILA | MindWaveDAO | Sinyal: 4/4 | Son hacim: $553,630 | En yuksek oran: 1.98x
-SXT | Space and Time | Sinyal: 4/4 | Son hacim: $86,205,140 | En yuksek oran: 1.98x
-ELG | EscoinToken | Sinyal: 4/4 | Son hacim: $658,570 | En yuksek oran: 1.95x
-CFX | Conflux | Sinyal: 4/4 | Son hacim: $26,066,384 | En yuksek oran: 1.95x
-BR | Bedrock | Sinyal: 4/4 | Son hacim: $10,966,240 | En yuksek oran: 1.94x
-XUSD | StraitsX USD | Sinyal: 4/4 | Son hacim: $17,065,969 | En yuksek oran: 1.90x
-WOO | WOO | Sinyal: 4/4 | Son hacim: $5,505,120 | En yuksek oran: 1.85x
-AERO | Aero | Sinyal: 4/4 | Son hacim: $67,365,105 | En yuksek oran: 1.85x
-ADI | ADI | Sinyal: 4/4 | Son hacim: $6,540,970 | En yuksek oran: 1.79x
-FLOKI | FLOKI | Sinyal: 4/4 | Son hacim: $32,101,934 | En yuksek oran: 1.75x
-NST | Ninja Squad Token | Sinyal: 4/4 | Son hacim: $413,876 | En yuksek oran: 1.73x
-QIE | QIE Blockchain | Sinyal: 4/4 | Son hacim: $56,656 | En yuksek oran: 1.73x
-UQC | Uquid Coin | Sinyal: 4/4 | Son hacim: $55,035 | En yuksek oran: 1.72x
-ZCHF | Frankencoin | Sinyal: 4/4 | Son hacim: $804,272 | En yuksek oran: 1.68x
-METAon | Meta Platforms Tokenized Stock (Ondo) | Sinyal: 4/4 | Son hacim: $5,404,291 | En yuksek oran: 1.67x
-PURR | Purr | Sinyal: 4/4 | Son hacim: $1,989,149 | En yuksek oran: 1.65x
-USDon | U.S. Dollar Tokenized Currency (Ondo) | Sinyal: 4/4 | Son hacim: $27,303,352 | En yuksek oran: 1.62x
-SOSO | SoSoValue | Sinyal: 4/4 | Son hacim: $6,042,544 | En yuksek oran: 1.50x
-WLD | Worldcoin | Sinyal: 4/4 | Son hacim: $328,129,855 | En yuksek oran: 1.49x
-ACT | Act I : The AI Prophecy | Sinyal: 4/4 | Son hacim: $43,275,595 | En yuksek oran: 1.48x
-SPCM | SPACEM WORLD | Sinyal: 4/4 | Son hacim: $416,199 | En yuksek oran: 1.48x
-FET | Artificial Superintelligence Alliance | Sinyal: 4/4 | Son hacim: $195,769,739 | En yuksek oran: 1.42x
-AMZNon | Amazon Tokenized Stock (Ondo) | Sinyal: 4/4 | Son hacim: $3,690,105 | En yuksek oran: 1.40x
-PEPE | Pepe | Sinyal: 4/4 | Son hacim: $410,902,547 | En yuksek oran: 1.36x
-ARARA | Araracoin | Sinyal: 4/4 | Son hacim: $19,051 | En yuksek oran: 1.30x
-GALA | Gala | Sinyal: 4/4 | Son hacim: $36,329,971 | En yuksek oran: 1.26x
-LBT | Law Blocks (AI) | Sinyal: 4/4 | Son hacim: $744,071 | En yuksek oran: 1.23x
-XPR | XPR Network | Sinyal: 4/4 | Son hacim: $2,382,781 | En yuksek oran: 1.22x
-ZBCN | Zebec Network | Sinyal: 4/4 | Son hacim: $10,950,975 | En yuksek oran: 1.17x
-AIAT | AI Analysis Token | Sinyal: 4/4 | Son hacim: $382,248 | En yuksek oran: 1.04x
-CAP | Cap | Sinyal: 3/3 | Son hacim: $87,508,249 | En yuksek oran: 6.83x
-GYEN | GYEN | Sinyal: 3/4 | Son hacim: $74 | En yuksek oran: 6.82x
-GROW | Grow | Sinyal: 3/4 | Son hacim: $2,219,435 | En yuksek oran: 5.73x
-SIREN | siren | Sinyal: 3/4 | Son hacim: $8,406,686 | En yuksek oran: 5.21x
-BILL | Billions Network | Sinyal: 3/3 | Son hacim: $69,246,014 | En yuksek oran: 4.96x
-O | o1.exchange | Sinyal: 3/3 | Son hacim: $121,946,903 | En yuksek oran: 4.51x
-DHN | Dohrnii | Sinyal: 3/4 | Son hacim: $9,006,774 | En yuksek oran: 4.49x
-GOLDGR | Goldgr | Sinyal: 3/4 | Son hacim: $3,717 | En yuksek oran: 3.56x
+HUNT | Hunt Town | Sinyal: 4/4 | Son hacim: $16,432,149 | En yuksek oran: 32.21x
+MVL | MVL | Sinyal: 4/4 | Son hacim: $4,430,697 | En yuksek oran: 30.67x
+LISTA | Lista DAO | Sinyal: 4/4 | Son hacim: $66,670,003 | En yuksek oran: 14.18x
+FRAX | Frax (prev. FXS) | Sinyal: 4/4 | Son hacim: $9,202,382 | En yuksek oran: 12.66x
+RALLY | Rally | Sinyal: 4/4 | Son hacim: $2,319,360 | En yuksek oran: 11.67x
+EDEN | OpenEden | Sinyal: 4/4 | Son hacim: $155,915,908 | En yuksek oran: 11.08x
+JELLYJELLY | Jelly-My-Jelly | Sinyal: 4/4 | Son hacim: $23,221,798 | En yuksek oran: 6.79x
+MMT | Momentum | Sinyal: 4/4 | Son hacim: $141,523,389 | En yuksek oran: 6.61x
+METAX | Meta tokenized stock (xStock) | Sinyal: 4/4 | Son hacim: $16,089,155 | En yuksek oran: 6.42x
+SPELL | Spell Token | Sinyal: 4/4 | Son hacim: $5,759,965 | En yuksek oran: 5.40x
+MEY | Mey Network | Sinyal: 4/4 | Son hacim: $4,002,172 | En yuksek oran: 5.24x
+EGLD | MultiversX | Sinyal: 4/4 | Son hacim: $53,284,415 | En yuksek oran: 5.10x
+YUSD | Aegis YUSD | Sinyal: 4/4 | Son hacim: $87,888 | En yuksek oran: 5.02x
+POND | Marlin | Sinyal: 4/4 | Son hacim: $3,704,937 | En yuksek oran: 4.96x
+BLESS | Bless | Sinyal: 4/4 | Son hacim: $30,726,564 | En yuksek oran: 4.95x
+DHN | Dohrnii | Sinyal: 4/4 | Son hacim: $9,861,102 | En yuksek oran: 4.85x
+INIT | Initia | Sinyal: 4/4 | Son hacim: $70,523,882 | En yuksek oran: 4.82x
+FLOKI | FLOKI | Sinyal: 4/4 | Son hacim: $80,477,475 | En yuksek oran: 4.35x
+USDY | Ondo US Dollar Yield | Sinyal: 4/4 | Son hacim: $4,490,184 | En yuksek oran: 3.91x
+NOT | Notcoin | Sinyal: 4/4 | Son hacim: $17,930,375 | En yuksek oran: 3.91x
+DESU | Dexsport | Sinyal: 4/4 | Son hacim: $71,429 | En yuksek oran: 3.66x
+ICNT | Impossible Cloud Network | Sinyal: 4/4 | Son hacim: $23,166,074 | En yuksek oran: 3.58x
+ZIL | Zilliqa | Sinyal: 4/4 | Son hacim: $16,244,260 | En yuksek oran: 3.44x
+0G | 0G | Sinyal: 4/4 | Son hacim: $98,515,014 | En yuksek oran: 3.36x
+POWER | Power Protocol | Sinyal: 4/4 | Son hacim: $26,622,603 | En yuksek oran: 3.34x
+XUSD | StraitsX USD | Sinyal: 4/4 | Son hacim: $27,543,090 | En yuksek oran: 3.03x
+IO | io.net | Sinyal: 4/4 | Son hacim: $103,312,613 | En yuksek oran: 2.98x
+FF | Falcon Finance | Sinyal: 4/4 | Son hacim: $44,858,712 | En yuksek oran: 2.91x
+WEMIX | WEMIX | Sinyal: 4/4 | Son hacim: $1,227,377 | En yuksek oran: 2.84x
+W | Wormhole | Sinyal: 4/4 | Son hacim: $192,755,463 | En yuksek oran: 2.83x
+MSTRX | MicroStrategy tokenized stock (xStock) | Sinyal: 4/4 | Son hacim: $15,259,009 | En yuksek oran: 2.68x
+USDAI | USDai | Sinyal: 4/4 | Son hacim: $2,993,495 | En yuksek oran: 2.55x
+USDon | U.S. Dollar Tokenized Currency (Ondo) | Sinyal: 4/4 | Son hacim: $42,780,763 | En yuksek oran: 2.54x
+RLUSD | Ripple USD | Sinyal: 4/4 | Son hacim: $505,025,266 | En yuksek oran: 2.47x
+DEOD | Decentrawood | Sinyal: 4/4 | Son hacim: $1,546,378 | En yuksek oran: 2.43x
+ELA | Elastos | Sinyal: 4/4 | Son hacim: $581,827 | En yuksek oran: 2.32x
+GALA | Gala | Sinyal: 4/4 | Son hacim: $66,165,836 | En yuksek oran: 2.30x
+BEAM | Beam | Sinyal: 4/4 | Son hacim: $14,647,515 | En yuksek oran: 2.28x
+IDOL | MEET48 | Sinyal: 4/4 | Son hacim: $18,835,263 | En yuksek oran: 2.17x
+SXT | Space and Time | Sinyal: 4/4 | Son hacim: $90,932,647 | En yuksek oran: 2.08x
+VOW | Vow | Sinyal: 4/4 | Son hacim: $230,285 | En yuksek oran: 1.99x
+EURC | EURC | Sinyal: 4/4 | Son hacim: $90,528,357 | En yuksek oran: 1.97x
+IMX | Immutable | Sinyal: 4/4 | Son hacim: $24,565,428 | En yuksek oran: 1.96x
+NILA | MindWaveDAO | Sinyal: 4/4 | Son hacim: $540,795 | En yuksek oran: 1.92x
+ADI | ADI | Sinyal: 4/4 | Son hacim: $6,348,089 | En yuksek oran: 1.74x
+ELG | EscoinToken | Sinyal: 4/4 | Son hacim: $580,685 | En yuksek oran: 1.71x
+APTM | Apertum | Sinyal: 4/4 | Son hacim: $818,300 | En yuksek oran: 1.71x
+NST | Ninja Squad Token | Sinyal: 4/4 | Son hacim: $403,024 | En yuksek oran: 1.68x
+RLB | Rollbit Coin | Sinyal: 4/4 | Son hacim: $396,589 | En yuksek oran: 1.67x
+VVV | Venice Token | Sinyal: 4/4 | Son hacim: $55,985,464 | En yuksek oran: 1.65x
+SOSO | SoSoValue | Sinyal: 4/4 | Son hacim: $6,279,578 | En yuksek oran: 1.56x
+FRXUSD | Frax USD | Sinyal: 4/4 | Son hacim: $4,147,084 | En yuksek oran: 1.51x
+KAVA | Kava | Sinyal: 4/4 | Son hacim: $13,227,123 | En yuksek oran: 1.50x
+TRUMP | OFFICIAL TRUMP | Sinyal: 4/4 | Son hacim: $373,618,155 | En yuksek oran: 1.46x
+SPCM | SPACEM WORLD | Sinyal: 4/4 | Son hacim: $405,044 | En yuksek oran: 1.43x
+FET | Artificial Superintelligence Alliance | Sinyal: 4/4 | Son hacim: $197,277,325 | En yuksek oran: 1.42x
+DIEM | Diem | Sinyal: 4/4 | Son hacim: $1,225,368 | En yuksek oran: 1.31x
+AMZNon | Amazon Tokenized Stock (Ondo) | Sinyal: 4/4 | Son hacim: $3,455,952 | En yuksek oran: 1.30x
+ARARA | Araracoin | Sinyal: 4/4 | Son hacim: $18,787 | En yuksek oran: 1.28x
+LBT | Law Blocks (AI) | Sinyal: 4/4 | Son hacim: $768,883 | En yuksek oran: 1.27x
+AIAT | AI Analysis Token | Sinyal: 4/4 | Son hacim: $389,460 | En yuksek oran: 1.06x
+GROW | Grow | Sinyal: 3/4 | Son hacim: $2,183,206 | En yuksek oran: 5.55x
+DCR | Decred | Sinyal: 3/4 | Son hacim: $2,874,137 | En yuksek oran: 5.08x
+O | o1.exchange | Sinyal: 3/3 | Son hacim: $141,453,283 | En yuksek oran: 4.99x
+STRCon | Strategy Stretch Preferred Tokenized Stock (Ondo) | Sinyal: 3/3 | Son hacim: $2,817,591 | En yuksek oran: 4.38x
+AUSD | AUSD | Sinyal: 3/4 | Son hacim: $15,683,873 | En yuksek oran: 4.17x
+FCT | FirmaChain | Sinyal: 3/3 | Son hacim: $2,154,771 | En yuksek oran: 3.98x
+CAP | Cap | Sinyal: 3/3 | Son hacim: $54,593,931 | En yuksek oran: 3.54x
+VELO | Velo | Sinyal: 3/4 | Son hacim: $9,194,062 | En yuksek oran: 3.53x
+USDCV | USD CoinVertible | Sinyal: 3/4 | Son hacim: $132,547,417 | En yuksek oran: 3.45x
 preOPAI | OpenAI
-Pre-IPO stock (Republic) | Sinyal: 3/3 | Son hacim: $1,403,040 | En yuksek oran: 3.29x
-EDEN | OpenEden | Sinyal: 3/4 | Son hacim: $45,532,340 | En yuksek oran: 3.25x
-VELO | Velo | Sinyal: 3/4 | Son hacim: $8,311,086 | En yuksek oran: 3.24x
-FRAX | Legacy Frax Dollar | Sinyal: 3/4 | Son hacim: $1,187,628 | En yuksek oran: 3.13x
-FIGHT | FIGHT | Sinyal: 3/4 | Son hacim: $23,057,112 | En yuksek oran: 3.07x
-OG | OG Fan Token | Sinyal: 3/4 | Son hacim: $6,361,316 | En yuksek oran: 3.02x
-SOXLx | Direxion Semiconductor Bull 3X tokenized ETF (xStock) | Sinyal: 3/3 | Son hacim: $17,596,175 | En yuksek oran: 2.85x
-LPT | Livepeer | Sinyal: 3/4 | Son hacim: $11,483,344 | En yuksek oran: 2.74x
-AUSD | AUSD | Sinyal: 3/4 | Son hacim: $10,314,642 | En yuksek oran: 2.73x
-AO | AO | Sinyal: 3/4 | Son hacim: $313,572 | En yuksek oran: 2.59x
-STRK | Starknet | Sinyal: 3/4 | Son hacim: $160,408,377 | En yuksek oran: 2.55x
-TQQQB | ProShares UltraPro QQQ Tokenized bStocks | Sinyal: 3/3 | Son hacim: $16,095,980 | En yuksek oran: 2.55x
-BLUR | Blur | Sinyal: 3/4 | Son hacim: $89,961,527 | En yuksek oran: 2.55x
-SOXLB | Semicon Bull 3X ETF Tokenized bStocks | Sinyal: 3/3 | Son hacim: $81,650,944 | En yuksek oran: 2.51x
-rNVDA | NVIDIA Tokenized Stock (Reality) | Sinyal: 3/3 | Son hacim: $22,141,437 | En yuksek oran: 2.49x
-FF | Falcon Finance | Sinyal: 3/4 | Son hacim: $37,711,120 | En yuksek oran: 2.49x
-ELSA | HeyElsa | Sinyal: 3/4 | Son hacim: $28,881,657 | En yuksek oran: 2.40x
-RED | RedStone | Sinyal: 3/4 | Son hacim: $6,612,255 | En yuksek oran: 2.31x
+Pre-IPO stock (Republic) | Sinyal: 3/3 | Son hacim: $1,175,156 | En yuksek oran: 2.72x
+rNVDA | NVIDIA Tokenized Stock (Reality) | Sinyal: 3/3 | Son hacim: $24,255,888 | En yuksek oran: 2.71x
+QQQX | Nasdaq tokenized ETF (xStock) | Sinyal: 3/4 | Son hacim: $9,017,607 | En yuksek oran: 2.56x
+STABLE | Stable | Sinyal: 3/4 | Son hacim: $71,522,085 | En yuksek oran: 2.44x
+QANX | QANplatform | Sinyal: 3/4 | Son hacim: $443,596 | En yuksek oran: 2.38x
+DRV | Derive | Sinyal: 3/4 | Son hacim: $17,451,816 | En yuksek oran: 2.36x
+BERA | Berachain | Sinyal: 3/4 | Son hacim: $73,226,428 | En yuksek oran: 2.33x
+SOXLx | Direxion Semiconductor Bull 3X tokenized ETF (xStock) | Sinyal: 3/3 | Son hacim: $14,436,388 | En yuksek oran: 2.31x
+TAKE | OVERTAKE | Sinyal: 3/4 | Son hacim: $5,340,283 | En yuksek oran: 2.16x
+NVDAX | NVIDIA tokenized stock (xStock) | Sinyal: 3/4 | Son hacim: $39,612,142 | En yuksek oran: 2.03x
+ARKM | Arkham | Sinyal: 3/4 | Son hacim: $101,552,979 | En yuksek oran: 1.97x
+rMSTR | MicroStrategy Tokenized Stock (Reality) | Sinyal: 3/3 | Son hacim: $1,852,082 | En yuksek oran: 1.91x
+FOLKS | Folks Finance | Sinyal: 3/4 | Son hacim: $2,824,012 | En yuksek oran: 1.88x
+ELSA | HeyElsa | Sinyal: 3/4 | Son hacim: $22,236,983 | En yuksek oran: 1.83x
+CATI | Catizen | Sinyal: 3/4 | Son hacim: $4,894,581 | En yuksek oran: 1.78x
+EIGEN | EigenCloud | Sinyal: 3/4 | Son hacim: $19,435,511 | En yuksek oran: 1.76x
+STX | Stacks | Sinyal: 3/4 | Son hacim: $22,151,377 | En yuksek oran: 1.76x
+FLUID | Fluid | Sinyal: 3/4 | Son hacim: $3,363,631 | En yuksek oran: 1.73x
+AB | AB | Sinyal: 3/4 | Son hacim: $1,148,372 | En yuksek oran: 1.70x
+TQQQB | ProShares UltraPro QQQ Tokenized bStocks | Sinyal: 3/3 | Son hacim: $10,558,886 | En yuksek oran: 1.66x
+BAN | Comedian | Sinyal: 3/4 | Son hacim: $6,198,917 | En yuksek oran: 1.65x
+AO | AO | Sinyal: 3/4 | Son hacim: $210,741 | En yuksek oran: 1.64x
+MNT | Mantle | Sinyal: 3/4 | Son hacim: $59,422,835 | En yuksek oran: 1.62x
+EURI | Eurite | Sinyal: 3/4 | Son hacim: $7,895,202 | En yuksek oran: 1.57x
+EURCV | EUR CoinVertible | Sinyal: 3/4 | Son hacim: $35,793,541 | En yuksek oran: 1.56x
+IOTA | IOTA | Sinyal: 3/4 | Son hacim: $9,241,440 | En yuksek oran: 1.49x
+MON | Monad | Sinyal: 3/4 | Son hacim: $46,186,507 | En yuksek oran: 1.49x
+BIO | Bio Protocol | Sinyal: 3/4 | Son hacim: $23,460,594 | En yuksek oran: 1.45x
+WCT | WalletConnect Token | Sinyal: 3/4 | Son hacim: $9,845,552 | En yuksek oran: 1.43x
+DEGEN | Degen | Sinyal: 3/4 | Son hacim: $3,551,408 | En yuksek oran: 1.39x
