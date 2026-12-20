@@ -1491,5 +1491,12 @@
     "alert_at": "2026-12-20T13:31:09.809691+00:00",
     "name": "开运⚡",
     "symbol": "开运⚡"
+  },
+  "0x325d1d13fc6c3cd935fc6e6e815652b9c47d7777": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-20T16:25:08.744094+00:00",
+    "name": "ZC",
+    "symbol": "ZC"
   }
 }
