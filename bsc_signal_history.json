@@ -1533,5 +1533,19 @@
     "alert_at": "2026-12-21T07:25:09.281197+00:00",
     "name": "善绵绵",
     "symbol": "善绵绵"
+  },
+  "0xd5a0c239ed93939e01cb3625dfb967da2a65b095": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-21T11:25:16.415710+00:00",
+    "name": "占卜链🐸",
+    "symbol": "占卜链🐸"
+  },
+  "0xc4e8627febb56e78a753cd8fca2f86c7459a7777": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-21T11:25:17.699274+00:00",
+    "name": "Binance Goat",
+    "symbol": "Henry"
   }
 }
