@@ -1498,5 +1498,12 @@
     "alert_at": "2026-12-20T16:25:08.744094+00:00",
     "name": "ZC",
     "symbol": "ZC"
+  },
+  "0xea6fb31abfc43c12a16d8ff01acc6d8069bf7777": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-21T00:25:25.848990+00:00",
+    "name": "美绵绵",
+    "symbol": "美绵绵"
   }
 }
