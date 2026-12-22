@@ -1624,5 +1624,12 @@
     "alert_at": "2026-12-22T16:25:09.056249+00:00",
     "name": "币安未来",
     "symbol": "币安未"
+  },
+  "0x0e650cd11a5de50cb51d0ad34decceb2f036559a": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-22T16:56:43.036107+00:00",
+    "name": "Bright",
+    "symbol": "BRI"
   }
 }
