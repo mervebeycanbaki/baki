@@ -1645,5 +1645,19 @@
     "alert_at": "2026-12-22T18:25:02.803102+00:00",
     "name": "善绵绵",
     "symbol": "善绵绵"
+  },
+  "0x07de6d3692422b0fc65bdca07762cb6b15d88773": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-22T20:25:09.360375+00:00",
+    "name": "好运属龙",
+    "symbol": "好运属龙"
+  },
+  "0x984a9649d8c6766e1009ada3e483307343e91060": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-22T20:25:10.680062+00:00",
+    "name": "GPT-Ada",
+    "symbol": "GPT-Ada"
   }
 }
