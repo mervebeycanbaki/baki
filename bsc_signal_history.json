@@ -1638,5 +1638,12 @@
     "alert_at": "2026-12-22T17:25:01.912371+00:00",
     "name": "1SHARE",
     "symbol": "1SHARE"
+  },
+  "0x7bb756ee9ed276c329dcc6523425658262ed7777": {
+    "alert_score": 68,
+    "score_version": 5,
+    "alert_at": "2026-12-22T18:25:02.803102+00:00",
+    "name": "善绵绵",
+    "symbol": "善绵绵"
   }
 }
