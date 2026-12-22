@@ -1596,5 +1596,12 @@
     "alert_at": "2026-12-22T00:25:04.815733+00:00",
     "name": "Binance Classic",
     "symbol": "BNBC"
+  },
+  "0x3463565afaeb5d211934a79117b6bfdb24ff7777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-22T05:25:10.655550+00:00",
+    "name": "WOJERK",
+    "symbol": "WOJERK"
   }
 }
