@@ -1722,5 +1722,12 @@
     "alert_at": "2026-12-23T20:25:05.684393+00:00",
     "name": "FICOIN",
     "symbol": "FIKMC"
+  },
+  "0x9e79168ba714a3adb5874057ccb617e699777777": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-23T21:25:03.449574+00:00",
+    "name": "责任",
+    "symbol": "责任"
   }
 }
