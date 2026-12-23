@@ -1687,5 +1687,12 @@
     "alert_at": "2026-12-23T08:24:32.351712+00:00",
     "name": "우땅이",
     "symbol": "Utang"
+  },
+  "0xda15ababb2c26e681b1fe69e3ee768c2e3247777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-23T11:24:47.660988+00:00",
+    "name": "币圈女王何一",
+    "symbol": "币圈女"
   }
 }
