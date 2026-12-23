@@ -1729,5 +1729,12 @@
     "alert_at": "2026-12-23T21:25:03.449574+00:00",
     "name": "责任",
     "symbol": "责任"
+  },
+  "0xaabc53008045036bae8f6c30eedc620bcc8b7777": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-23T22:25:11.297808+00:00",
+    "name": "Long March 5",
+    "symbol": "胖五"
   }
 }
