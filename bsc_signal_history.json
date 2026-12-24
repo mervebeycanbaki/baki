@@ -1736,5 +1736,12 @@
     "alert_at": "2026-12-23T22:25:11.297808+00:00",
     "name": "Long March 5",
     "symbol": "胖五"
+  },
+  "0x78759364a3f28eab7def003c866e344d3f817777": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-24T03:26:42.940370+00:00",
+    "name": "Zhiyin",
+    "symbol": "知音"
   }
 }
