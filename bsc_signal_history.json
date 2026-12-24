@@ -1785,5 +1785,19 @@
     "alert_at": "2026-12-24T18:54:15.546003+00:00",
     "name": "RepressedMouse",
     "symbol": "压抑鼠"
+  },
+  "0x6dfeac5d8161c3a68fd9d1731d09e12ddfbd7777": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-24T22:25:06.346426+00:00",
+    "name": "PQAGENTS",
+    "symbol": "PQA"
+  },
+  "0xf6e1452d1b37329af486754091c28c1a42d97777": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-24T22:25:07.828411+00:00",
+    "name": "Daughter",
+    "symbol": "女兒"
   }
 }
