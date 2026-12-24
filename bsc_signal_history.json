@@ -1757,5 +1757,12 @@
     "alert_at": "2026-12-24T08:25:10.384270+00:00",
     "name": "Korea Meta",
     "symbol": "KORE"
+  },
+  "0x73a5bf3b80ddfb7f603313f86bd2490534a27777": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-24T09:26:30.876087+00:00",
+    "name": "Long March 5",
+    "symbol": "胖五"
   }
 }
