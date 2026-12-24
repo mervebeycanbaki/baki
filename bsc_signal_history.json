@@ -1743,5 +1743,12 @@
     "alert_at": "2026-12-24T03:26:42.940370+00:00",
     "name": "Zhiyin",
     "symbol": "知音"
+  },
+  "0x33b0bdf0b974522e6dd53d573e0ac32bfac57653": {
+    "alert_score": 60,
+    "score_version": 5,
+    "alert_at": "2026-12-24T07:25:07.384495+00:00",
+    "name": "Real BSC",
+    "symbol": "REAL"
   }
 }
