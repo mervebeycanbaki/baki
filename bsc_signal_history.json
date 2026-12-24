@@ -1764,5 +1764,19 @@
     "alert_at": "2026-12-24T09:26:30.876087+00:00",
     "name": "Long March 5",
     "symbol": "胖五"
+  },
+  "0x92a6b7929202801c0a9a400916bbdd58b4b47777": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-24T11:25:06.493838+00:00",
+    "name": "头顶一块布",
+    "symbol": "全球我"
+  },
+  "0x21d97dead65422bb82fbd7491ea325592b9f7777": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-24T11:25:07.857686+00:00",
+    "name": "지성의횃불 시대의양심",
+    "symbol": "횃불"
   }
 }
