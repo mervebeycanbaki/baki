@@ -1750,5 +1750,12 @@
     "alert_at": "2026-12-24T07:25:07.384495+00:00",
     "name": "Real BSC",
     "symbol": "REAL"
+  },
+  "0xc193a76b9cb91b43d15102281815f736d0b53f30": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-24T08:25:10.384270+00:00",
+    "name": "Korea Meta",
+    "symbol": "KORE"
   }
 }
