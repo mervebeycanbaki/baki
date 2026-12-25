@@ -1820,5 +1820,12 @@
     "alert_at": "2026-12-25T20:25:04.443015+00:00",
     "name": "Money🍔",
     "symbol": "MONE🍔"
+  },
+  "0x7f6743e1c0d776d1d654ce65950ab9048d72e53f": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-25T21:25:09.126328+00:00",
+    "name": "BIT",
+    "symbol": "BIT"
   }
 }
