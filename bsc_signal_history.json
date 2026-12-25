@@ -1799,5 +1799,12 @@
     "alert_at": "2026-12-24T22:25:07.828411+00:00",
     "name": "Daughter",
     "symbol": "女兒"
+  },
+  "0x580462511f1e2fe678e9d32fd11c5bfae8cee65c": {
+    "alert_score": 57,
+    "score_version": 5,
+    "alert_at": "2026-12-25T07:25:08.321598+00:00",
+    "name": "十二生肖😎",
+    "symbol": "十二生肖😎"
   }
 }
