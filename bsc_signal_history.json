@@ -1806,5 +1806,19 @@
     "alert_at": "2026-12-25T07:25:08.321598+00:00",
     "name": "十二生肖😎",
     "symbol": "十二生肖😎"
+  },
+  "0xde6badcdb8515af8b53e146de87eff2f6197f04e": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-25T20:25:03.088930+00:00",
+    "name": "FDAO",
+    "symbol": "FDAO"
+  },
+  "0x09db4638d96625d3ca145e0ede27d89df71f331a": {
+    "alert_score": 53,
+    "score_version": 5,
+    "alert_at": "2026-12-25T20:25:04.443015+00:00",
+    "name": "Money🍔",
+    "symbol": "MONE🍔"
   }
 }
