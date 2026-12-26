@@ -1876,5 +1876,12 @@
     "alert_at": "2026-12-26T16:25:05.786138+00:00",
     "name": "🐸智能金融",
     "symbol": "🐸智能金融"
+  },
+  "0x74511102cc9d11bb9dedbd20498fd7ad7faf7583": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-26T17:24:47.508906+00:00",
+    "name": "BNBC",
+    "symbol": "BNBC"
   }
 }
