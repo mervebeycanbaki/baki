@@ -1869,5 +1869,12 @@
     "alert_at": "2026-12-26T15:24:55.637509+00:00",
     "name": "QueenToken",
     "symbol": "QUE"
+  },
+  "0xfb6b0ed3040049d23e5a23f46d773ee4b7236576": {
+    "alert_score": 70,
+    "score_version": 5,
+    "alert_at": "2026-12-26T16:25:05.786138+00:00",
+    "name": "🐸智能金融",
+    "symbol": "🐸智能金融"
   }
 }
