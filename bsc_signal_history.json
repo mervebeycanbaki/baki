@@ -1834,5 +1834,12 @@
     "alert_at": "2026-12-25T22:25:19.780559+00:00",
     "name": "币安不打羊",
     "symbol": "币安不打羊"
+  },
+  "0x9fae7cd29535f90565c50aff6ddc298d0cc195fe": {
+    "alert_score": 63,
+    "score_version": 5,
+    "alert_at": "2026-12-26T03:25:03.302085+00:00",
+    "name": "Baby Staffy",
+    "symbol": "BS"
   }
 }
