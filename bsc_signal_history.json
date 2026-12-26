@@ -1883,5 +1883,12 @@
     "alert_at": "2026-12-26T17:24:47.508906+00:00",
     "name": "BNBC",
     "symbol": "BNBC"
+  },
+  "0x1c1530a8df5833102e396e2c5c7d7ed689277777": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-26T20:24:18.774638+00:00",
+    "name": "格莱普正念之城",
+    "symbol": "GMC"
   }
 }
