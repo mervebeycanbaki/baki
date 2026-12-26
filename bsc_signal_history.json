@@ -1890,5 +1890,12 @@
     "alert_at": "2026-12-26T20:24:18.774638+00:00",
     "name": "格莱普正念之城",
     "symbol": "GMC"
+  },
+  "0x9df0ea4f0ded3fc384727f09473da83690880efa": {
+    "alert_score": 56,
+    "score_version": 5,
+    "alert_at": "2026-12-26T21:25:02.902592+00:00",
+    "name": "Andy",
+    "symbol": "ANDY"
   }
 }
