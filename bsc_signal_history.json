@@ -1862,5 +1862,12 @@
     "alert_at": "2026-12-26T14:25:16.826288+00:00",
     "name": "Lambo Pepe🦆",
     "symbol": "LP🦆"
+  },
+  "0x4c8e43a0941758bd80d317b2c91f5190db98e714": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-26T15:24:55.637509+00:00",
+    "name": "QueenToken",
+    "symbol": "QUE"
   }
 }
