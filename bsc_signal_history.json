@@ -1848,5 +1848,12 @@
     "alert_at": "2026-12-26T04:25:02.952363+00:00",
     "name": "狮子座币🍔",
     "symbol": "狮子座币🍔"
+  },
+  "0xf25ed5330fa00b06760ed0dd1f4f2ed8b77655b0": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-26T12:25:03.914506+00:00",
+    "name": "🌙MoonChain",
+    "symbol": "🌙MOO"
   }
 }
