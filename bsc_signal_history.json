@@ -1841,5 +1841,12 @@
     "alert_at": "2026-12-26T03:25:03.302085+00:00",
     "name": "Baby Staffy",
     "symbol": "BS"
+  },
+  "0xb1da9638d1e8c55554cb95da7de335108592d5bc": {
+    "alert_score": 59,
+    "score_version": 5,
+    "alert_at": "2026-12-26T04:25:02.952363+00:00",
+    "name": "狮子座币🍔",
+    "symbol": "狮子座币🍔"
   }
 }
