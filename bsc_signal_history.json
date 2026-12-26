@@ -1855,5 +1855,12 @@
     "alert_at": "2026-12-26T12:25:03.914506+00:00",
     "name": "🌙MoonChain",
     "symbol": "🌙MOO"
+  },
+  "0x527c171a1f6624cc6e250b69d9a1053cf7ebd715": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-26T14:25:16.826288+00:00",
+    "name": "Lambo Pepe🦆",
+    "symbol": "LP🦆"
   }
 }
