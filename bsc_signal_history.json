@@ -1897,5 +1897,12 @@
     "alert_at": "2026-12-26T21:25:02.902592+00:00",
     "name": "Andy",
     "symbol": "ANDY"
+  },
+  "0xfdc360ea1026a189812c5eda242bc8397c517777": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-27T10:25:11.101623+00:00",
+    "name": "Quantum Inu",
+    "symbol": "量子狗"
   }
 }
