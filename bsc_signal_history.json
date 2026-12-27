@@ -1911,5 +1911,12 @@
     "alert_at": "2026-12-27T11:25:06.588411+00:00",
     "name": "MetaPopcat V2",
     "symbol": "MV"
+  },
+  "0xd28c551b1d9c40856d4dc01938ebb0860893c6cb": {
+    "alert_score": 56,
+    "score_version": 5,
+    "alert_at": "2026-12-27T20:25:04.085851+00:00",
+    "name": "NinjaWhale",
+    "symbol": "NINJ"
   }
 }
