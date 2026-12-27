@@ -1904,5 +1904,12 @@
     "alert_at": "2026-12-27T10:25:11.101623+00:00",
     "name": "Quantum Inu",
     "symbol": "量子狗"
+  },
+  "0x62d77113d4212ccd696762cd00fae861761e6c58": {
+    "alert_score": 54,
+    "score_version": 5,
+    "alert_at": "2026-12-27T11:25:06.588411+00:00",
+    "name": "MetaPopcat V2",
+    "symbol": "MV"
   }
 }
