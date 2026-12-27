@@ -1918,5 +1918,12 @@
     "alert_at": "2026-12-27T20:25:04.085851+00:00",
     "name": "NinjaWhale",
     "symbol": "NINJ"
+  },
+  "0xb90a13d1c564e27e692f7688096f017a0d817777": {
+    "alert_score": 66,
+    "score_version": 5,
+    "alert_at": "2026-12-27T20:47:47.415648+00:00",
+    "name": "POPCZ",
+    "symbol": "POPCZ"
   }
 }
