@@ -1925,5 +1925,12 @@
     "alert_at": "2026-12-27T20:47:47.415648+00:00",
     "name": "POPCZ",
     "symbol": "POPCZ"
+  },
+  "0x0f024d7357775981a5840b34f3bfaf2c93b05e78": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-28T07:25:07.901159+00:00",
+    "name": "MOONCAT",
+    "symbol": "MOONCAT"
   }
 }
