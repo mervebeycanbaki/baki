@@ -1932,5 +1932,12 @@
     "alert_at": "2026-12-28T07:25:07.901159+00:00",
     "name": "MOONCAT",
     "symbol": "MOONCAT"
+  },
+  "0xac2b36d91fe8e3717071d9c92e1a1f3c7c7fa350": {
+    "alert_score": 69,
+    "score_version": 5,
+    "alert_at": "2026-12-28T11:25:08.793755+00:00",
+    "name": "大佬链",
+    "symbol": "大佬链"
   }
 }
