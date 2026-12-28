@@ -1946,5 +1946,12 @@
     "alert_at": "2026-12-28T14:25:04.658664+00:00",
     "name": "🍕ShibaCock",
     "symbol": "🍕SHI"
+  },
+  "0xc9d4384abcbbfd6c332a5ce7bc21f41d6638fc98": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-28T18:24:19.598620+00:00",
+    "name": "善绵绵",
+    "symbol": "善绵绵"
   }
 }
