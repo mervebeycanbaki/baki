@@ -1953,5 +1953,19 @@
     "alert_at": "2026-12-28T18:24:19.598620+00:00",
     "name": "善绵绵",
     "symbol": "善绵绵"
+  },
+  "0xca520ee3975954fef138617eb5d168d1bb265e1f": {
+    "alert_score": 58,
+    "score_version": 5,
+    "alert_at": "2026-12-28T19:13:11.360462+00:00",
+    "name": "520",
+    "symbol": "CAS20"
+  },
+  "0xb7c3925b7643d298db67b1f0d3f9212d423b74b8": {
+    "alert_score": 50,
+    "score_version": 5,
+    "alert_at": "2026-12-28T19:13:14.106120+00:00",
+    "name": "GPT-Ada",
+    "symbol": "GPT-Ada"
   }
 }
