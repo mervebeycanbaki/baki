@@ -1995,5 +1995,12 @@
     "alert_at": "2026-12-29T18:25:19.029695+00:00",
     "name": "Coin Study🍜",
     "symbol": "CS🍜"
+  },
+  "0x735d03411efa66e75a84e60ba6e63c64f0568be1": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-29T19:25:03.376306+00:00",
+    "name": "FREAK",
+    "symbol": "FREAK"
   }
 }
