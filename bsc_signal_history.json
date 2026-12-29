@@ -1967,5 +1967,12 @@
     "alert_at": "2026-12-28T19:13:14.106120+00:00",
     "name": "GPT-Ada",
     "symbol": "GPT-Ada"
+  },
+  "0x509b05fb607c2c0492684ee2377e59c6843d67f2": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-29T02:31:43.861053+00:00",
+    "name": "法华经",
+    "symbol": "法华经"
   }
 }
