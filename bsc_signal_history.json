@@ -1974,5 +1974,12 @@
     "alert_at": "2026-12-29T02:31:43.861053+00:00",
     "name": "法华经",
     "symbol": "法华经"
+  },
+  "0x56ba8a4d47becaa543bf1b8a74a3e5024dfdf710": {
+    "alert_score": 52,
+    "score_version": 5,
+    "alert_at": "2026-12-29T07:25:08.052771+00:00",
+    "name": "Trump",
+    "symbol": "TRUM"
   }
 }
