@@ -1988,5 +1988,12 @@
     "alert_at": "2026-12-29T16:25:05.032926+00:00",
     "name": "造浪",
     "symbol": "造浪"
+  },
+  "0xccfc245fa99123f51c03b5bbd4a3a6c71a99b800": {
+    "alert_score": 51,
+    "score_version": 5,
+    "alert_at": "2026-12-29T18:25:19.029695+00:00",
+    "name": "Coin Study🍜",
+    "symbol": "CS🍜"
   }
 }
