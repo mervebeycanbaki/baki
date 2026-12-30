@@ -30,6 +30,7 @@ MIN_SIGNAL_SCORE = 50
 SCORE_ALERT_INCREASE = 10
 MAX_ALERTS_PER_SCAN = 20
 SCORE_VERSION = 5  # 1 dk OHLCV tabanli hacim ivmesi
+TELEGRAM_ENABLED = False  # BSC botunun Telegram bildirimleri kapali
 
 SIGNAL_HISTORY_FILE = Path("bsc_signal_history.json")
 
@@ -106,6 +107,10 @@ def number(value, default=0.0):
 
 
 def send_telegram(message):
+    if not TELEGRAM_ENABLED:
+        print("TELEGRAM: Bu bot icin bildirimler devre disi.")
+        return False
+
     bot_token = os.getenv("BSC_TELEGRAM_BOT_TOKEN")
     chat_id = os.getenv("BSC_TELEGRAM_CHAT_ID")
 
